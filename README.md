@@ -99,7 +99,83 @@
    <br>
     
 (uncategorized for now)</summary>
-  Tornados, Jerma985, Vinesauce, Opus Magnum, Postal 2, Osomatsu-San, Fact Attack Adventures, Touhou, Buckshot Fantasy, Splatoon, Fortnite, Deadpool, Ena (love Ena Dream BBQ), Garry's Mod, Animal Crossing, The Legend of Zelda (Breath of the Wild + Twilight Princess), Pikmin, Osu!, Taiko no Tatsujin, FNAF, Façade, Class of 09 (not flip side.), Cookie Run Kingdom, Mario 64 Ds port, Higurashi + Umineko When They Cry, Scribblenauts, Girls Last Tour, Serial Experiments Lain, Yo-Kai Watch, Eddsworld, Black Mirror, Moral Orel, House MD, Saiki K, Kill Bill, JoJo's Bizarre Adventure, Death Note, Dead Kennedys (more to be added) 
+  Tornados
+  <br>
+  Jerma985
+  <br>
+  Vinesauce
+  <br>
+  Opus Magnum
+  <br>
+  Postal 2
+  <br>
+  Osomatsu-San
+  <br>
+  Fact Attack Adventures
+  <br>
+  Touhou
+  <br>
+  Buckshot Fantasy
+  <br>
+  Splatoon
+  <br>
+  Fortnite
+  <br>
+  Deadpool
+  <br>
+  Ena (love Ena Dream BBQ)
+  <br>
+  Garry's Mod
+  <br>
+  Animal Crossing
+  <br>
+  The Legend of Zelda (Breath of the Wild + Twilight Princess)
+  <br>
+  Pikmin
+  <br>
+  Osu!
+  <br>
+  Taiko no Tatsujin
+  <br>
+  FNAF
+  <br>
+  Façade
+  <br>
+  Class of 09 (not flip side.)
+  <br>
+  Cookie Run Kingdom
+  <br>
+  Mario 64 Ds port
+  <br>
+  Higurashi + Umineko When They Cry
+  <br>
+  Scribblenauts
+  <br>
+  Girls Last Tour
+  <br>
+  Serial Experiments Lain
+  <br>
+  Yo-Kai Watch
+  <br>
+  Eddsworld
+  <br>
+  Black Mirror
+  <br>
+  Moral Orel
+  <br>
+  House MD
+  <br>
+  Saiki K
+  <br>
+  Kill Bill
+  <br>
+  JoJo's Bizarre Adventure
+  <br>
+  Death Note
+  <br>
+  Dead Kennedys 
+  <br>
+  (more to be added) 
 </details>
 · · ─ ·✶· ─ · ·
 <br>
