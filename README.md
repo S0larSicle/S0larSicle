@@ -99,19 +99,23 @@
    <br>
     
 (uncategorized for now)</summary>
-  Tornados
+
+star * next to what I am interested in the most at the moment
   <br>
-  Jerma985
   <br>
-  Vinesauce
+  *Tornados
   <br>
-  Opus Magnum
+  *Jerma985
+  <br>
+  *Vinesauce
+  <br>
+  *Opus Magnum
   <br>
   Postal 2
   <br>
   Osomatsu-San
   <br>
-  Fact Attack Adventures
+  *Fact Attack Adventures
   <br>
   Touhou
   <br>
@@ -119,13 +123,13 @@
   <br>
   Splatoon
   <br>
-  Fortnite
+  *Fortnite
   <br>
   Deadpool
   <br>
   Ena (love Ena Dream BBQ)
   <br>
-  Garry's Mod
+  *Garry's Mod
   <br>
   Animal Crossing
   <br>
@@ -147,15 +151,15 @@
   <br>
   Mario 64 Ds port
   <br>
-  Conspiricies and Whistleblowers
+  *Conspiricies and Whistleblowers
   <br>
-  Prison stories
+  *Prison stories
   <br>
-  Higurashi + Umineko When They Cry
+  *Higurashi + Umineko When They Cry
   <br>
   Scribblenauts
   <br>
-  Girls Last Tour
+  *Girls Last Tour
   <br>
   Serial Experiments Lain
   <br>
@@ -177,7 +181,7 @@
   <br>
   Death Note
   <br>
-  Dead Kennedys 
+  *Dead Kennedys 
   <br>
   (more to be added) 
 </details>
