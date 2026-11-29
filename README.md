@@ -99,23 +99,26 @@
    <br>
     
 (uncategorized for now)</summary>
-
-star * next to what I am interested in the most at the moment
+ ⋆⋅✧⋅⋆ ──── ⋆⋅✧⋅⋆ ──── ⋆⋅✧⋅⋆ ──── ⋆⋅✧⋅⋆ ──── ⋆⋅✧⋅⋆ 
+<br>
+[star * next to what I am interested in the most at the moment]
+<br>
+ ⋆⋅✧⋅⋆ ──── ⋆⋅✧⋅⋆ ──── ⋆⋅✧⋅⋆ ──── ⋆⋅✧⋅⋆ ──── ⋆⋅✧⋅⋆ 
   <br>
   <br>
-  *Tornados
+  **Tornados (Can talk about these for hours)
   <br>
-  *Jerma985
+  **Jerma985
   <br>
-  *Vinesauce
+  **Vinesauce
   <br>
-  *Opus Magnum
+  **Opus Magnum
   <br>
   Postal 2
   <br>
   Osomatsu-San
   <br>
-  *Fact Attack Adventures
+  **Fact Attack Adventures
   <br>
   Touhou
   <br>
@@ -123,13 +126,13 @@ star * next to what I am interested in the most at the moment
   <br>
   Splatoon
   <br>
-  *Fortnite
+  **Fortnite
   <br>
   Deadpool
   <br>
   Ena (love Ena Dream BBQ)
   <br>
-  *Garry's Mod
+  **Garry's Mod
   <br>
   Animal Crossing
   <br>
@@ -151,15 +154,15 @@ star * next to what I am interested in the most at the moment
   <br>
   Mario 64 Ds port
   <br>
-  *Conspiricies and Whistleblowers
+  **Conspiricies and Whistleblowers
   <br>
-  *Prison stories
+  **Prison stories
   <br>
   *Higurashi + Umineko When They Cry
   <br>
   Scribblenauts
   <br>
-  *Girls Last Tour
+  **Girls Last Tour
   <br>
   Serial Experiments Lain
   <br>
@@ -181,9 +184,9 @@ star * next to what I am interested in the most at the moment
   <br>
   Death Note
   <br>
-  *Dead Kennedys 
+  **Dead Kennedys 
   <br>
-  Ska music (Madness + The Specials)
+  **Ska music (Madness + The Specials)
   <br>
   (more to be added) 
 </details>
