@@ -199,8 +199,6 @@
 <img src="assets/sparkleon.gif" alt="a" /> <img src="assets/JermaStamp.gif" alt="a" />  <img src="assets/AphexTwin.gif" alt="a" /> <img src="assets/Toolbar.gif" alt="a" /> <img src="assets/Sims.gif" alt="a" /> <img src="assets/My_Blinkie_CR_Milky_Way_Cookie.gif" alt="a" /> <img src="assets/ILovePurple.gif" alt="a" />
 <br>
 ꒷꒦꒷꒦꒷꒦꒷꒦꒷꒦꒷꒷꒦꒷꒦꒷꒦꒷꒦꒷꒦꒷꒷꒦꒷꒦꒷꒦꒷꒦꒷꒦꒷꒷꒦꒷꒦꒷꒦꒷꒦꒷꒦꒷꒷꒦꒷꒦꒷꒦꒷꒦꒷꒦꒷꒷꒦꒷꒦꒷꒦꒷꒦꒷꒦꒷꒷꒦꒷꒦꒷꒦꒷꒦꒷꒦꒷꒷꒦꒷꒦꒷꒦꒷꒦꒷꒦꒷
-<br>
- <img src="assets/giphy.gif" alt="a" /> 
  <br>
 
 </div>
