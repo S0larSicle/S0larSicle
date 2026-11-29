@@ -183,6 +183,8 @@ star * next to what I am interested in the most at the moment
   <br>
   *Dead Kennedys 
   <br>
+  Ska music (Madness + The Specials)
+  <br>
   (more to be added) 
 </details>
 · · ─ ·✶· ─ · ·
