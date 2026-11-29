@@ -194,6 +194,7 @@
 <br>
 <img src="assets/genderfluid3.png" alt="a" /> <img src="assets/peter.gif" alt="a" /> <img src="assets/flan.gif" alt="a" /> <img src="assets/accat.gif" alt="a" /> <img src="assets/fnaf.gif" alt="a" /> <img src="assets/jermba.png" alt="a" /> <img src="assets/seal.png" alt="a" /> <img src="assets/seel.png" alt="a" /> <img src="assets/nippa.gif" alt="a" /> <img src="assets/renaa.gif" alt="a" /> <img src="assets/ashley1.webp" alt="a" /> <img src="assets/nyancat.gif" alt="a" /> <img src="assets/crystalpepsi.png" alt="a" /> <img src="assets/squidsisters.png" alt="a" /> <img src="assets/checkerboard.png" alt="a" /> 
 <br>
+<img src="assets/sparkleon.gif" alt="a" /> <img src="assets/JermaStamp.gif" alt="a" />  <img src="assets/AphexTwin.gif" alt="a" /> <img src="assets/Toolbar.gif" alt="a" /> <img src="assets/Sims.gif" alt="a" /> 
 <br>
 
  <img src="assets/tsuki-chan-seal.gif" alt="a" /> 
