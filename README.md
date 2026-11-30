@@ -204,14 +204,15 @@
 <br>
 ᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓ
 <br>
-<img src="assets/peter.gif" alt="a" />
-<img src="assets/purple.png" alt="a" />
 <img src="assets/Eddsworld.png" alt="a" />
 <img src="assets/BestOfCory.gif" alt="a" />
 <img src="assets/Newgrounds.png" alt="a" />
 <img src="assets/bestofzach.png" /> 
 <img src="assets/eddsworldboat.gif" alt="a" />
-<img src="assets/homeless.gif" alt="a" />
+<img src="assets/deadkennedys.webp" /> 
+<img src="assets/Davidbyrne.webp" alt="a" />
+<img src="assets/talkingheads.png" alt="a" />
+<img src="assets/RIL.gif" alt="a" />
 <img src="assets/seal.png" alt="a" /> 
 <img src="assets/seel.png" alt="a" /> 
 <img src="assets/seal.gif" alt="a" /> 
@@ -223,28 +224,50 @@
 <img src="assets/jermba.png" alt="a" /> 
 <img src="assets/jerm.gif" alt="a" />
 <img src="assets/jermburg.gif" alt="a" /> 
+<img src="assets/jermaspin.webp" alt="a" />
+<img src="assets/punch.webp" alt="a" />
 <img src="assets/sus.png" alt="a" /> 
 <img src="assets/Joel.gif" alt="a" /> 
 <img src="assets/nippa.gif" alt="a" /> 
+<img src="assets/rika.png" alt="a" />
 <img src="assets/renaa.gif" alt="a" /> 
 <img src="assets/ashley1.webp" alt="a" /> 
 <img src="assets/flan.gif" alt="a" />
 <img src="assets/accat.gif" alt="a" /> 
 <img src="assets/Bob.png" alt="a" />
 <img src="assets/fnaf.gif" alt="a" />
+<img src="assets/taiko.gif" alt="a" />
 <img src="assets/squidsisters.png" alt="a" />
 <img src="assets/Postal.png" alt="a" /> 
 <img src="assets/Osu.png" alt="a" />
 <img src="assets/Gmod.png" alt="a" /> 
 <img src="assets/Faith.png" alt="a" /> 
-<img src="assets/deadkennedys.webp" /> 
-<img src="assets/Davidbyrne.webp" alt="a" />
-<img src="assets/talkingheads.png" alt="a" />
-<img src="assets/RIL.gif" alt="a" />
+<img src="assets/coral.webp" alt="a" />
+<img src="assets/ena.gif" alt="a" />
+<img src="assets/taski.webp" alt="a" />
+<img src="assets/ichilook.webp" alt="a" />
+<img src="assets/ichicat.webp" alt="a" />
+<img src="assets/ososangrossed.webp" alt="a" />
+<img src="assets/ichicomp.webp" alt="a" />
+<img src="assets/jyushi.webp" alt="a" />
+<img src="assets/ichimatsu.png" alt="a" />
+<img src="assets/chorochew.webp" alt="a" />
+<img src="assets/factys.gif" alt="a" />
+<img src="assets/factystampy.png" alt="a" />
+<img src="assets/spaghetti.gif" alt="a" />
+<img src="assets/waow.png" alt="a" />
+<img src="assets/miki.png" alt="a" />
+<img src="assets/peter.gif" alt="a" />
+<img src="assets/purple.png" alt="a" />
 <img src="assets/checkerboard.png" alt="a" />
 <img src="assets/crystalpepsi.png" alt="a" />
 <img src="assets/genderfluid3.png" alt="a" />
 <img src="assets/nyancat.gif" alt="a" />
+<img src="assets/speedpaint.gif" alt="a" />
+<img src="assets/tacnayn.gif" alt="a" />
+<img src="assets/OHHHH.gif" alt="a" />
+<img src="assets/homeless.gif" alt="a" />
+<img src="assets/tornadostamp.webp" alt="a" />
 <br>
 .................................................................................................................................................................................................................................................................
 <br>
