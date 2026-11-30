@@ -58,9 +58,6 @@
   <br>
   -Low empaths (no offense)
   <br>
-  <br>
-  -TCC
-  <br>
   <br> 
   -Radqueers
   <br>
