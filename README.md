@@ -1,12 +1,12 @@
 <sup>best viewed on pc! </sup>
 <div align="center">
 
-▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀
+⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈.⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈.⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈.
 <img src="assets/facty.gif" alt="a" /> <img src="assets/miku.gif" alt="a" /> <img src="assets/cirno.gif" alt="a" /> <img src="assets/ashwa.gif" alt="a" /> 
 
 </div>
 
-▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀
+⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈.⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈.⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈.
 
 <div align="center">
 <img src="assets/tumblr_940fdc6c541abcc4978428892b177ea7_49042773_100.webp" alt="a" /> <img src="https://komarev.com/ghpvc/?username=s0larsicle&color=blueviolet&style=for-the-badge&label=Skibidis" alt="Profile Views" /> <img src="assets/tumblr_a4ec80b55fb9de7e1043ce3cce2d9f7a_bb40bdc9_100.webp" alt="b" />
@@ -192,21 +192,76 @@
   <br>
   (more to be added) 
 </details>
-꒷꒦꒷꒦꒷꒦꒷꒦꒷꒦꒷꒷꒦꒷꒦꒷꒦꒷꒦꒷꒦꒷꒷꒦꒷꒦꒷꒦꒷꒦꒷꒦꒷꒷꒦꒷꒦꒷꒦꒷꒦꒷꒦꒷꒷꒦꒷꒦꒷꒦꒷꒦꒷꒦꒷꒷꒦꒷꒦꒷꒦꒷꒦꒷꒦꒷꒷꒦꒷꒦꒷꒦꒷꒦꒷꒦꒷꒷꒦꒷꒦꒷꒦꒷꒦꒷꒦꒷
+ᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓ
 <br>
-<img src="assets/genderfluid3.png" alt="a" /> <img src="assets/peter.gif" alt="a" /> <img src="assets/flan.gif" alt="a" /> <img src="assets/accat.gif" alt="a" /> <img src="assets/Bob.png" alt="a" /> <img src="assets/fnaf.gif" alt="a" /> <img src="assets/jermba.png" alt="a" /> <img src="assets/jerm.gif" alt="a" /> <img src="assets/jermburg.gif" alt="a" /> <img src="assets/sus.png" alt="a" /> <img src="assets/Joel.gif" alt="a" /> <img src="assets/seal.png" alt="a" /> <img src="assets/seel.png" alt="a" /> <img src="assets/seal.gif" alt="a" /> <img src="assets/MamegomaArm.png" alt="a" /> <img src="assets/RainbowMamegoma.gif" alt="a" /> <img src="assets/Stamp_Mamegoma_4.gif" alt="a" /> <img src="assets/Mamegoma2.gif" alt="a" /> <img src="assets/Mamegoma.gif" alt="a" /><img src="assets/nippa.gif" alt="a" /> <img src="assets/renaa.gif" alt="a" /> <img src="assets/ashley1.webp" alt="a" /> <img src="assets/nyancat.gif" alt="a" /> <img src="assets/crystalpepsi.png" alt="a" /> <img src="assets/squidsisters.png" alt="a" /> <img src="assets/checkerboard.png" alt="a" /> <img src="assets/homeless.gif" alt="a" /> <img src="assets/Postal.png" alt="a" /> <img src="assets/Osu.png" alt="a" /> <img src="assets/Gmod.png" alt="a" /> <img src="assets/Faith.png" alt="a" /> <img src="assets/Newgrounds.png" alt="a" /> <img src="assets/Eddsworld.png" alt="a" /> <img src="assets/BestOfCory.gif" alt="a" /> <img src="assets/House.png" alt="a" /> 
+<img src="assets/peter.gif" alt="a" />
+<img src="assets/jermba.png" alt="a" /> 
+<img src="assets/jerm.gif" alt="a" />
+<img src="assets/jermburg.gif" alt="a" /> 
+<img src="assets/sus.png" alt="a" /> 
+<img src="assets/Joel.gif" alt="a" /> 
+<img src="assets/BestOfCory.gif" alt="a" />
+<img src="assets/Newgrounds.png" alt="a" />
+<img src="assets/bestofzach.png" /> 
+<img src="assets/seal.png" alt="a" /> 
+<img src="assets/seel.png" alt="a" /> 
+<img src="assets/seal.gif" alt="a" /> 
+<img src="assets/MamegomaArm.png" alt="a" /> 
+<img src="assets/crystalpepsi.png" alt="a" />
+<img src="assets/RainbowMamegoma.gif" alt="a" /> 
+<img src="assets/Stamp_Mamegoma_4.gif" alt="a" /> 
+<img src="assets/Mamegoma2.gif" alt="a" /> 
+<img src="assets/Mamegoma.gif" alt="a" />
+<img src="assets/genderfluid3.png" alt="a" />
+<img src="assets/nippa.gif" alt="a" /> 
+<img src="assets/renaa.gif" alt="a" /> 
+<img src="assets/ashley1.webp" alt="a" /> 
+<img src="assets/flan.gif" alt="a" />
+<img src="assets/accat.gif" alt="a" /> 
+<img src="assets/Bob.png" alt="a" />
+<img src="assets/fnaf.gif" alt="a" />
+<img src="assets/nyancat.gif" alt="a" />
+<img src="assets/squidsisters.png" alt="a" />
+<img src="assets/homeless.gif" alt="a" />
+<img src="assets/Postal.png" alt="a" /> 
+<img src="assets/Osu.png" alt="a" />
+<img src="assets/Gmod.png" alt="a" /> 
+<img src="assets/Faith.png" alt="a" /> 
+<img src="assets/Eddsworld.png" alt="a" />
+<img src="assets/eddsworldboat.gif" alt="a" />
+<img src="assets/deadkennedys.webp" /> 
+<img src="assets/checkerboard.png" alt="a" />
+<img src="assets/Davidbyrne.webp" alt="a" />
+<img src="assets/talkingheads.png" alt="a" />
+<img src="assets/RIL.gif" alt="a" />
+<img src="assets/purple.png" alt="a" />
 <br>
-꒷꒦꒷꒦꒷꒦꒷꒦꒷꒦꒷꒷꒦꒷꒦꒷꒦꒷꒦꒷꒦꒷꒷꒦꒷꒦꒷꒦꒷꒦꒷꒦꒷꒷꒦꒷꒦꒷꒦꒷꒦꒷꒦꒷꒷꒦꒷꒦꒷꒦꒷꒦꒷꒦꒷꒷꒦꒷꒦꒷꒦꒷꒦꒷꒦꒷꒷꒦꒷꒦꒷꒦꒷꒦꒷꒦꒷꒷꒦꒷꒦꒷꒦꒷꒦꒷꒦꒷
+.........................................................................................................................................................................................................................................................................................
 <br>
-<img src="assets/sparkleon.gif" alt="a" /> <img src="assets/JermaStamp.gif" alt="a" />  <img src="assets/AphexTwin.gif" alt="a" /> <img src="assets/Toolbar.gif" alt="a" /> <img src="assets/Sims.gif" alt="a" /> <img src="assets/My_Blinkie_CR_Milky_Way_Cookie.gif" alt="a" /> <img src="assets/ILovePurple.gif" alt="a" />
 <br>
-꒷꒦꒷꒦꒷꒦꒷꒦꒷꒦꒷꒷꒦꒷꒦꒷꒦꒷꒦꒷꒦꒷꒷꒦꒷꒦꒷꒦꒷꒦꒷꒦꒷꒷꒦꒷꒦꒷꒦꒷꒦꒷꒦꒷꒷꒦꒷꒦꒷꒦꒷꒦꒷꒦꒷꒷꒦꒷꒦꒷꒦꒷꒦꒷꒦꒷꒷꒦꒷꒦꒷꒦꒷꒦꒷꒦꒷꒷꒦꒷꒦꒷꒦꒷꒦꒷꒦꒷
+<img src="assets/sparkleon.gif" alt="a" />
+<img src="assets/JermaStamp.gif" alt="a" /> 
+<img src="assets/AphexTwin.gif" alt="a" /> 
+<img src="assets/onceinalifetime.gif" alt="a" />
+<img src="assets/sameasiteverwas.webp" alt="a" />
+<img src="assets/talkingheads.gif" alt="a" />
+<img src="assets/BTDH.gif" alt="a" />
+<img src="assets/DK.gif" alt="a" />
+<img src="assets/Toolbar.gif" alt="a" />
+<img src="assets/Sims.gif" alt="a" /> 
+<img src="assets/luckystar.gif" /> 
+<img src="assets/My_Blinkie_CR_Milky_Way_Cookie.gif" alt="a" />
+<img src="assets/ILovePurple.gif" alt="a" />
+<img src="assets/typeo.gif" alt="a" />
+<br>
+ᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓ
  <br>
 
 </div>
-
-▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀
 <div align="center">
+  ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈.⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈.⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈.
+  <br>
 <img src="assets/jermiku.gif" alt="a" /> <img src="assets/vinesauce.gif" alt="a" /> <img src="assets/jerma.gif" alt="a" /> <img src="assets/dollhouse.gif" alt="a" />
-  ▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀
+  <br>
+⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈.⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈.⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈.
 </div>
