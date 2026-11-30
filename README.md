@@ -204,6 +204,8 @@
 <br>
 ᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓ
 <br>
+<details>
+  <summary>𝗦𝘁𝗮𝗺𝗽𝘀 & 𝗕𝗹𝗶𝗻𝗸𝗶𝗲𝘀</summary>
 <img src="assets/Eddsworld.png" alt="a" />
 <img src="assets/BestOfCory.gif" alt="a" />
 <img src="assets/Newgrounds.png" alt="a" />
@@ -288,6 +290,8 @@
 <img src="assets/My_Blinkie_CR_Milky_Way_Cookie.gif" alt="a" />
 <img src="assets/ILovePurple.gif" alt="a" />
 <br>
+  
+</details>
 ᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓ
  <br>
 </div>
