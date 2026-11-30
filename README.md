@@ -217,9 +217,14 @@
 <img src="assets/factystampy.png" alt="a" />
 <img src="assets/spaghetti.gif" alt="a" />
 <img src="assets/waow.png" alt="a" />
+ <img src="assets/crystalpepsi.png" alt="a" />
 <img src="assets/seal.png" alt="a" /> 
 <img src="assets/seel.png" alt="a" /> 
 <img src="assets/seal.gif" alt="a" /> 
+  <img src="assets/sealcrawl.webp" alt="a" />
+ <img src="assets/sealsnowstamp.webp" alt="a" />
+ <img src="assets/ball.png" alt="a" />
+ <img src="assets/cottonball.png" alt="a" />
 <img src="assets/MamegomaArm.png" alt="a" /> 
 <img src="assets/RainbowMamegoma.gif" alt="a" /> 
 <img src="assets/Stamp_Mamegoma_4.gif" alt="a" /> 
@@ -229,6 +234,7 @@
 <img src="assets/jerm.gif" alt="a" />
 <img src="assets/jermburg.gif" alt="a" /> 
 <img src="assets/jermaspin.webp" alt="a" />
+  <img src="assets/jermalogo.png" alt="a" />
 <img src="assets/punch.webp" alt="a" />
 <img src="assets/sus.png" alt="a" /> 
 <img src="assets/Joel.gif" alt="a" /> 
@@ -236,6 +242,8 @@
 <img src="assets/rika.png" alt="a" />
 <img src="assets/renaa.gif" alt="a" /> 
 <img src="assets/ashley1.webp" alt="a" /> 
+ <img src="assets/vib.png" alt="a" />
+ <img src="assets/bald.png" alt="a" />
 <img src="assets/flan.gif" alt="a" />
 <img src="assets/accat.gif" alt="a" /> 
 <img src="assets/Bob.png" alt="a" />
@@ -261,10 +269,10 @@
 <img src="assets/Davidbyrne.webp" alt="a" />
 <img src="assets/talkingheads.png" alt="a" />
 <img src="assets/RIL.gif" alt="a" />
+  <img src="assets/hawaii.gif" alt="a" />
 <img src="assets/peter.gif" alt="a" />
 <img src="assets/purple.png" alt="a" />
 <img src="assets/checkerboard.png" alt="a" />
-<img src="assets/crystalpepsi.png" alt="a" />
 <img src="assets/genderfluid3.png" alt="a" />
 <img src="assets/nyancat.gif" alt="a" />
 <img src="assets/speedpaint.gif" alt="a" />
@@ -272,6 +280,7 @@
 <img src="assets/OHHHH.gif" alt="a" />
 <img src="assets/homeless.gif" alt="a" />
 <img src="assets/tornadostamp.webp" alt="a" />
+ <img src="assets/tornado.webp" alt="a" />
 <br>
 ...................................................................................................................................................................................................................
 <br>
@@ -285,7 +294,9 @@
 <img src="assets/AphexTwin.gif" alt="a" /> 
 <img src="assets/typeo.gif" alt="a" />
 <img src="assets/Toolbar.gif" alt="a" />
+  <img src="assets/palette.webp" alt="a" />
 <img src="assets/Sims.gif" alt="a" /> 
+  <img src="assets/peepthehorror.gif" alt="a" />
 <img src="assets/sparkleon.gif" alt="a" />
 <img src="assets/JermaStamp.gif" alt="a" /> 
 <img src="assets/luckystar.gif" /> 
