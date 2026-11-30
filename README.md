@@ -18,7 +18,7 @@
   · · ─ ·✶· ─ · ·
  <details>
   <summary>𝗔𝗯𝗼𝘂𝘁 𝗺𝗲</summary>
--My name is Leighton/Aubrey :D I am 18 years old, soon to be 19 on January 27th.
+-My name is Leighton :D I'm 18 years old, soon to be 19 on January 27th.
    <br>
    <br>
    -I am American (I don't really want to be 😭)
