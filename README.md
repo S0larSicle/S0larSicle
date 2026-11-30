@@ -239,20 +239,21 @@
 .................................................................................................................................................................................................................................................................
 <br>
 <br>
-<img src="assets/sparkleon.gif" alt="a" />
-<img src="assets/JermaStamp.gif" alt="a" /> 
-<img src="assets/AphexTwin.gif" alt="a" /> 
 <img src="assets/onceinalifetime.gif" alt="a" />
 <img src="assets/sameasiteverwas.webp" alt="a" />
+<img src="assets/SAME AS IT EVER WAS.gif" alt="a" />
 <img src="assets/talkingheads.gif" alt="a" />
 <img src="assets/BTDH.gif" alt="a" />
 <img src="assets/DK.gif" alt="a" />
+<img src="assets/AphexTwin.gif" alt="a" /> 
+<img src="assets/typeo.gif" alt="a" />
 <img src="assets/Toolbar.gif" alt="a" />
 <img src="assets/Sims.gif" alt="a" /> 
+<img src="assets/sparkleon.gif" alt="a" />
+<img src="assets/JermaStamp.gif" alt="a" /> 
 <img src="assets/luckystar.gif" /> 
 <img src="assets/My_Blinkie_CR_Milky_Way_Cookie.gif" alt="a" />
 <img src="assets/ILovePurple.gif" alt="a" />
-<img src="assets/typeo.gif" alt="a" />
 <br>
 ᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓ
  <br>
