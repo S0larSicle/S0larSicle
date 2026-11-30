@@ -205,24 +205,26 @@
 ᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓᨓ
 <br>
 <img src="assets/peter.gif" alt="a" />
+<img src="assets/purple.png" alt="a" />
+<img src="assets/Eddsworld.png" alt="a" />
+<img src="assets/BestOfCory.gif" alt="a" />
+<img src="assets/Newgrounds.png" alt="a" />
+<img src="assets/bestofzach.png" /> 
+<img src="assets/eddsworldboat.gif" alt="a" />
+<img src="assets/homeless.gif" alt="a" />
+<img src="assets/seal.png" alt="a" /> 
+<img src="assets/seel.png" alt="a" /> 
+<img src="assets/seal.gif" alt="a" /> 
+<img src="assets/MamegomaArm.png" alt="a" /> 
+<img src="assets/RainbowMamegoma.gif" alt="a" /> 
+<img src="assets/Stamp_Mamegoma_4.gif" alt="a" /> 
+<img src="assets/Mamegoma2.gif" alt="a" /> 
+<img src="assets/Mamegoma.gif" alt="a" />
 <img src="assets/jermba.png" alt="a" /> 
 <img src="assets/jerm.gif" alt="a" />
 <img src="assets/jermburg.gif" alt="a" /> 
 <img src="assets/sus.png" alt="a" /> 
 <img src="assets/Joel.gif" alt="a" /> 
-<img src="assets/BestOfCory.gif" alt="a" />
-<img src="assets/Newgrounds.png" alt="a" />
-<img src="assets/bestofzach.png" /> 
-<img src="assets/seal.png" alt="a" /> 
-<img src="assets/seel.png" alt="a" /> 
-<img src="assets/seal.gif" alt="a" /> 
-<img src="assets/MamegomaArm.png" alt="a" /> 
-<img src="assets/crystalpepsi.png" alt="a" />
-<img src="assets/RainbowMamegoma.gif" alt="a" /> 
-<img src="assets/Stamp_Mamegoma_4.gif" alt="a" /> 
-<img src="assets/Mamegoma2.gif" alt="a" /> 
-<img src="assets/Mamegoma.gif" alt="a" />
-<img src="assets/genderfluid3.png" alt="a" />
 <img src="assets/nippa.gif" alt="a" /> 
 <img src="assets/renaa.gif" alt="a" /> 
 <img src="assets/ashley1.webp" alt="a" /> 
@@ -230,21 +232,19 @@
 <img src="assets/accat.gif" alt="a" /> 
 <img src="assets/Bob.png" alt="a" />
 <img src="assets/fnaf.gif" alt="a" />
-<img src="assets/nyancat.gif" alt="a" />
 <img src="assets/squidsisters.png" alt="a" />
-<img src="assets/homeless.gif" alt="a" />
 <img src="assets/Postal.png" alt="a" /> 
 <img src="assets/Osu.png" alt="a" />
 <img src="assets/Gmod.png" alt="a" /> 
 <img src="assets/Faith.png" alt="a" /> 
-<img src="assets/Eddsworld.png" alt="a" />
-<img src="assets/eddsworldboat.gif" alt="a" />
 <img src="assets/deadkennedys.webp" /> 
-<img src="assets/checkerboard.png" alt="a" />
 <img src="assets/Davidbyrne.webp" alt="a" />
 <img src="assets/talkingheads.png" alt="a" />
 <img src="assets/RIL.gif" alt="a" />
-<img src="assets/purple.png" alt="a" />
+<img src="assets/checkerboard.png" alt="a" />
+<img src="assets/crystalpepsi.png" alt="a" />
+<img src="assets/genderfluid3.png" alt="a" />
+<img src="assets/nyancat.gif" alt="a" />
 <br>
 .................................................................................................................................................................................................................................................................
 <br>
