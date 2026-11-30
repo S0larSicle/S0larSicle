@@ -217,7 +217,6 @@
 <img src="assets/factystampy.png" alt="a" />
 <img src="assets/spaghetti.gif" alt="a" />
 <img src="assets/waow.png" alt="a" />
- <img src="assets/crystalpepsi.png" alt="a" />
 <img src="assets/seal.png" alt="a" /> 
 <img src="assets/seel.png" alt="a" /> 
 <img src="assets/seal.gif" alt="a" /> 
@@ -271,6 +270,7 @@
 <img src="assets/RIL.gif" alt="a" />
   <img src="assets/hawaii.gif" alt="a" />
 <img src="assets/peter.gif" alt="a" />
+ <img src="assets/crystalpepsi.png" alt="a" />
 <img src="assets/purple.png" alt="a" />
 <img src="assets/checkerboard.png" alt="a" />
 <img src="assets/genderfluid3.png" alt="a" />
