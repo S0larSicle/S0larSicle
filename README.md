@@ -252,11 +252,11 @@
 <img src="assets/jyushi.webp" alt="a" />
 <img src="assets/ichimatsu.png" alt="a" />
 <img src="assets/chorochew.webp" alt="a" />
+<img src="assets/miki.png" alt="a" />
 <img src="assets/deadkennedys.webp" /> 
 <img src="assets/Davidbyrne.webp" alt="a" />
 <img src="assets/talkingheads.png" alt="a" />
 <img src="assets/RIL.gif" alt="a" />
-<img src="assets/miki.png" alt="a" />
 <img src="assets/peter.gif" alt="a" />
 <img src="assets/purple.png" alt="a" />
 <img src="assets/checkerboard.png" alt="a" />
