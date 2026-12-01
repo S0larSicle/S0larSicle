@@ -304,8 +304,7 @@
 <img src="assets/tornado.webp" alt="a" />
 <img src="assets/tacnayn.gif" alt="a" />
 <br>
-...................................................................................................................................................................................................................
-<br>
+<img src="assets/stardivider.webp" alt="a" />
 <br>
 <img src="assets/onceinalifetime.gif" alt="a" />
 <img src="assets/sameasiteverwas.webp" alt="a" />
