@@ -319,6 +319,8 @@
  <img src="assets/bjork.webp" alt="a" />
 <img src="assets/Toolbar.gif" alt="a" />
   <img src="assets/palette.webp" alt="a" />
+ <img src="assets/anotherpostal.webp" alt="a" />
+ <img src="assets/postalblinkie.webp" alt="a" />
 <img src="assets/Sims.gif" alt="a" /> 
   <img src="assets/peepthehorror.gif" alt="a" />
 <img src="assets/sparkleon.gif" alt="a" />
@@ -326,8 +328,7 @@
 <img src="assets/luckystar.gif" /> 
 <img src="assets/My_Blinkie_CR_Milky_Way_Cookie.gif" alt="a" />
 <img src="assets/ILovePurple.gif" alt="a" />
- <img src="assets/anotherpostal.webp" alt="a" />
- <img src="assets/postalblinkie.webp" alt="a" />
+
 <br>
   
 </details>
