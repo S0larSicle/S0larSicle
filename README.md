@@ -235,6 +235,7 @@
 <img src="assets/sus.png" alt="a" /> 
 <img src="assets/Joel.gif" alt="a" /> 
 <img src="assets/nippa.gif" alt="a" /> 
+ <img src="assets/higurashigirlslasttour.png" alt="a" /> 
 <img src="assets/rika.png" alt="a" />
 <img src="assets/renaa.gif" alt="a" /> 
 <img src="assets/ashley1.webp" alt="a" /> 
