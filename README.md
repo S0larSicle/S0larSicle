@@ -204,7 +204,9 @@
 ✶· ─ · · ─ ·✶· ─ · · · ─ ·✶· ─ · · ─ ·✶· ─ · · ─ ·✶· ─ · · ─ ·✶
 <br>
 <details>
-  <summary>𝗦𝘁𝗮𝗺𝗽𝘀 & 𝗕𝗹𝗶𝗻𝗸𝗶𝗲𝘀 (eyestrain warning)</summary>
+  <summary>𝗦𝘁𝗮𝗺𝗽𝘀 & 𝗕𝗹𝗶𝗻𝗸𝗶𝗲𝘀
+   <br>
+     (eyestrain warning)</summary>
  
 <img src="assets/Eddsworld.png" alt="a" />
 
