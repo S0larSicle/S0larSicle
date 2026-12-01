@@ -119,7 +119,7 @@
   <br>
   Postal 2
   <br>
-  Osomatsu-San
+  **Osomatsu-San
   <br>
   **Fact Attack Adventures
   <br>
