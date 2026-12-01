@@ -189,6 +189,8 @@
   <br>
   **Ska music (Madness + The Specials)
   <br>
+  **Collecting web graphics
+  <br>
   (more to be added) 
 </details>
 ✶· ─ · · ─ ·✶· ─ · · · ─ ·✶· ─ · · ─ ·✶· ─ · · ─ ·✶· ─ · · ─ ·✶
