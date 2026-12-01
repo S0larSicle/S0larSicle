@@ -8,8 +8,7 @@
 
 ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈.⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈.⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. 
 <div align="center">
- 
-https://github.com/user-attachments/assets/37b4e8e5-0c89-401a-863e-80bd97ee1eec
+
 
  <img src="https://komarev.com/ghpvc/?username=s0larsicle&color=blueviolet&flat&label=Skibidis" alt="Profile Views" /> 
   <br>
