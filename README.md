@@ -209,6 +209,21 @@
   <summary>𝗦𝘁𝗮𝗺𝗽𝘀 & 𝗕𝗹𝗶𝗻𝗸𝗶𝗲𝘀
    <br>
      ⠀⠀(eyestrain warning)</summary>
+
+
+
+<img src="assets/nyancat.gif" alt="a" />
+
+<img src="assets/tornadostamp.webp" alt="a" />
+
+<img src="assets/cathedral.png" alt="a" />
+
+<img src="assets/tornado.webp" alt="a" />
+
+<img src="assets/tacnayn.gif" alt="a" />
+
+<br>
+<br>
  
 <img src="assets/Eddsworld.png" alt="a" />
 
@@ -471,18 +486,7 @@
 
 <img src="assets/sad.webp" alt="a" />
 
-<br>
-<br>
 
-<img src="assets/nyancat.gif" alt="a" />
-
-<img src="assets/tornadostamp.webp" alt="a" />
-
-<img src="assets/cathedral.png" alt="a" />
-
-<img src="assets/tornado.webp" alt="a" />
-
-<img src="assets/tacnayn.gif" alt="a" />
 
 
 <br>
