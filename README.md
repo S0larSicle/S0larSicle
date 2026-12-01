@@ -339,6 +339,8 @@
 
 <img src="assets/luckystar.webp" alt="a" />
 
+<img src="assets/rocky.gif" alt="a" />
+
 <img src="assets/djpon3_gif.gif" alt="a" />
 
 <img src="assets/ashley1.webp" alt="a" /> 
