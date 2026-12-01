@@ -207,151 +207,378 @@
   <summary>𝗦𝘁𝗮𝗺𝗽𝘀 & 𝗕𝗹𝗶𝗻𝗸𝗶𝗲𝘀 (eyestrain warning)</summary>
  
 <img src="assets/Eddsworld.png" alt="a" />
+
 <img src="assets/BestOfCory.gif" alt="a" />
+
 <img src="assets/Newgrounds.png" alt="a" />
+
 <img src="assets/bestofzach.png" /> 
+
 <img src="assets/eddsworldboat.gif" alt="a" />
+
 <img src="assets/factys.gif" alt="a" />
+
 <img src="assets/factystampy.png" alt="a" />
+
 <img src="assets/spaghetti.gif" alt="a" />
+
 <img src="assets/waow.png" alt="a" />
+
 <img src="assets/seal.png" alt="a" /> 
+
 <img src="assets/seel.png" alt="a" /> 
+
 <img src="assets/seal.gif" alt="a" /> 
+
 <img src="assets/sealcrawl.webp" alt="a" />
+
 <img src="assets/sealsnowstamp.webp" alt="a" />
+
 <img src="assets/ball.png" alt="a" />
+
 <img src="assets/cottonball.png" alt="a" />
+
  <img src="assets/grub.png" alt="a" />
+ 
  <img src="assets/sealbite.png" alt="a" />
+ 
  <img src="assets/sadwetseal.png" alt="a" />
+
 <img src="assets/sealboop.gif" alt="a" />
+
 <img src="assets/weddellseal.gif" alt="a" />
+
+<img src="assets/weddellseal2.png" alt="a" />
+
+<img src="assets/loveharpseal.png" alt="a" />
+
+<img src="assets/loveseal.png" alt="a" />
+ 
  <img src="assets/sealthing.webp" alt="a" />
+ 
  <img src="assets/mamegomababi.png" alt="a" />
+
 <img src="assets/MamegomaArm.png" alt="a" /> 
+
 <img src="assets/RainbowMamegoma.gif" alt="a" /> 
+
 <img src="assets/Stamp_Mamegoma_4.gif" alt="a" /> 
+
 <img src="assets/Mamegoma2.gif" alt="a" /> 
+
 <img src="assets/Mamegoma.gif" alt="a" />
+
+
+<img src="assets/chinchilla.png" alt="a" />
+
+<img src="assets/mole.png" alt="a" />
+
+<img src="assets/honkycat.png" alt="a" />
+
+<img src="assets/mycat.png" alt="a" />
+
+<img src="assets/turtle.png" alt="a" />
+
+<img src="assets/pallascat.png" alt="a" />
+
+<img src="assets/silkie.png" alt="a" />
+
+<img src="assets/snowowl.png" alt="a" />
+
+<img src="assets/flyingcat.png" alt="a" />
+
+<img src="assets/weirdcat.png" alt="a" />
+
 <img src="assets/jermba.png" alt="a" /> 
+
 <img src="assets/jerm.gif" alt="a" />
+
 <img src="assets/jermburg.gif" alt="a" /> 
+
 <img src="assets/jermaspin.webp" alt="a" />
+
 <img src="assets/punch.webp" alt="a" />
+
 <img src="assets/sus.png" alt="a" /> 
- <img src="assets/jermalogo.png" alt="a" />
+
+<img src="assets/jermalogo.png" alt="a" />
+
 <img src="assets/Joel.gif" alt="a" /> 
+
 <img src="assets/nippa.gif" alt="a" /> 
+
 <img src="assets/rika.png" alt="a" />
+
 <img src="assets/renaa.gif" alt="a" /> 
- <img src="assets/higurashigirlslasttour.png" alt="a" /> 
- <img src="assets/yuu.png" alt="a" />
- <img src="assets/girlslasttour.gif" alt="a" />
- <img src="assets/ichilook.webp" alt="a" />
+
+<img src="assets/higurashigirlslasttour.png" alt="a" /> 
+
+<img src="assets/yuu.png" alt="a" />
+
+<img src="assets/girlslasttour.gif" alt="a" />
+
+<img src="assets/ichilook.webp" alt="a" />
+
 <img src="assets/ichicat.webp" alt="a" />
+
 <img src="assets/ososangrossed.webp" alt="a" />
+
 <img src="assets/ichicomp.webp" alt="a" />
+
 <img src="assets/jyushi.webp" alt="a" />
+
 <img src="assets/ichimatsu.png" alt="a" />
+
 <img src="assets/chorochew.webp" alt="a" />
- <img src="assets/joseph_joestar.jpeg" alt="a" />
- <img src="assets/diavolo.webp" alt="a" />
- <img src="assets/luckystar.webp" alt="a" />
+
+<img src="assets/joseph_joestar.jpeg" alt="a" />
+
+<img src="assets/diavolo.webp" alt="a" />
+
+<img src="assets/luckystar.webp" alt="a" />
+
+<img src="assets/djpon3_gif.gif" alt="a" />
+
 <img src="assets/ashley1.webp" alt="a" /> 
+
 <img src="assets/vib.png" alt="a" />
- <img src="assets/brisket.gif" alt="a" />
+
+<img src="assets/brisket.gif" alt="a" />
+
+<img src="assets/faust.gif" alt="a" />
+
 <img src="assets/bald.png" alt="a" />
+
+<img src="assets/patchyfumo.png" alt="a" />
+
 <img src="assets/flan.gif" alt="a" />
+
 <img src="assets/accat.gif" alt="a" /> 
+
 <img src="assets/Bob.png" alt="a" />
- <img src="assets/lovespringtrap.png" alt="a" />
+
+<img src="assets/noonesaroundtohelp.gif" alt="a" />
+
+<img src="assets/lovespringtrap.png" alt="a" />
+
 <img src="assets/fnaf.gif" alt="a" />
+
 <img src="assets/taiko.gif" alt="a" />
- <img src="assets/tachyeon.wbep.webp" alt="a" />
- <img src="assets/goldship.webp" alt="a" />
+
+<img src="assets/tachyeon.wbep.webp" alt="a" />
+
+<img src="assets/goldship.webp" alt="a" />
+
 <img src="assets/squidsisters.png" alt="a" />
+
+<img src="assets/offthehook.gif" alt="a" />
+
+<img src="assets/acht.png" alt="a" />
+
 <img src="assets/Postal.png" alt="a" /> 
+
 <img src="assets/Osu.png" alt="a" />
+
 <img src="assets/Gmod.png" alt="a" /> 
- <img src="assets/TF2.webp" alt="a" />
+
+<img src="assets/TF2.webp" alt="a" />
+
 <img src="assets/Faith.png" alt="a" /> 
-  <img src="assets/faithstamp.png" alt="a" />
+
+<img src="assets/faithstamp.png" alt="a" />
+
 <img src="assets/opuss_stamp.png" alt="a" />
- <img src="assets/3ds.gif" alt="a" />
+
+<img src="assets/3ds.gif" alt="a" />
+
+
+
+<img src="assets/deoxys.png" alt="a" />
+
+<img src="assets/bulbmin.gif" alt="a" />
+
+<img src="assets/louie.gif" alt="a" />
+
+
+
+<img src="assets/midna.gif" alt="a" />
+
+
+
 <img src="assets/ilovemyds.png" alt="a" />
+
 <img src="assets/coral.webp" alt="a" />
+
 <img src="assets/ena.gif" alt="a" />
+
 <img src="assets/taski.webp" alt="a" />
+
 <img src="assets/miki.png" alt="a" />
- <img src="assets/checkerboard.png" alt="a" />
+
+<img src="assets/checkerboard.png" alt="a" />
+
 <img src="assets/deadkennedys.webp" /> 
- <img src="assets/otypenegative.png" alt="a" />
- <img src="assets/talkingheadsgreen.png" alt="a" /> 
+
+<img src="assets/otypenegative.png" alt="a" />
+
+<img src="assets/talkingheadsgreen.png" alt="a" /> 
+
 <img src="assets/Davidbyrne.webp" alt="a" />
- <img src="assets/truestories.png" alt="a" />
+
+<img src="assets/truestories.png" alt="a" />
+
 <img src="assets/RIL.gif" alt="a" />
- <img src="assets/talkingheads.png" alt="a" />
+
+<img src="assets/talkingheads.png" alt="a" />
+
 <img src="assets/hawaii.gif" alt="a" />
+
 <img src="assets/2d.png" alt="a" />
+
 <img src="assets/murdoc.png" alt="a" />
+
 <img src="assets/crystalpepsi.png" alt="a" />
+
+<img src="assets/matrix.gif" alt="a" />
+
 <img src="assets/purple.png" alt="a" />
+
 <img src="assets/speedpaint.gif" alt="a" />
- <img src="assets/peter.gif" alt="a" />
-<img src="assets/OHHHH.gif" alt="a" />
-<img src="assets/homeless.gif" alt="a" />
- <img src="assets/mrbeast.webp" alt="a" />
- <img src="assets/how.png" alt="a" />
- <img src="assets/BTD.webp" alt="a" />
- <img src="assets/markiplier.webp" alt="a" />
- <img src="assets/flight.webp" alt="a" />
- <img src="assets/sad.webp" alt="a" />
-<img src="assets/nyancat.gif" alt="a" />
-<img src="assets/tornadostamp.webp" alt="a" />
- <img src="assets/cathedral.png" alt="a" />
-<img src="assets/tornado.webp" alt="a" />
-<img src="assets/tacnayn.gif" alt="a" />
+
 <img src="assets/louiswain.png" alt="a" />
+
+<img src="assets/peter.gif" alt="a" />
+
+<img src="assets/OHHHH.gif" alt="a" />
+
+<img src="assets/homeless.gif" alt="a" />
+
+<img src="assets/mrbeast.webp" alt="a" />
+
+<img src="assets/how.png" alt="a" />
+
+<img src="assets/BTD.webp" alt="a" />
+
+<img src="assets/markiplier.webp" alt="a" />
+
+<img src="assets/flight.webp" alt="a" />
+
+<img src="assets/sad.webp" alt="a" />
+
+<br>
+
+<img src="assets/nyancat.gif" alt="a" />
+
+<img src="assets/tornadostamp.webp" alt="a" />
+
+<img src="assets/cathedral.png" alt="a" />
+
+<img src="assets/tornado.webp" alt="a" />
+
+<img src="assets/tacnayn.gif" alt="a" />
+
 
 <br>
 <img src="assets/stardivider.webp" alt="a" />
 <br>
 
+
 <img src="assets/onceinalifetime.gif" alt="a" />
+
 <img src="assets/sameasiteverwas.webp" alt="a" />
+
 <img src="assets/SAME AS IT EVER WAS.gif" alt="a" />
+
 <img src="assets/talkingheads.gif" alt="a" />
+
 <img src="assets/BTDH.gif" alt="a" />
+
 <img src="assets/DK.gif" alt="a" />
+
 <img src="assets/AphexTwin.gif" alt="a" /> 
+
 <img src="assets/typeo.gif" alt="a" />
- <img src="assets/bjork.webp" alt="a" />
- <img src="assets/debut.gif" alt="a" />
- <img src="assets/hawaiiblinkie.gif" alt="a" />
-<img src="assets/Toolbar.gif" alt="a" />
-  <img src="assets/palette.webp" alt="a" />
-  <img src="assets/My_Blinkie_CR_Milky_Way_Cookie.gif" alt="a" />
-  <img src="assets/ifortnite.gif" alt="a" />
-  <img src="assets/brisketblinkie.gif" alt="a" />
-<img src="assets/aba.gif" alt="a" />
- <img src="assets/anotherpostal.webp" alt="a" />
- <img src="assets/postalblinkie.webp" alt="a" />
-<img src="assets/Sims.gif" alt="a" />
-<img src="assets/fnaf2.gif" alt="a" />
-  <img src="assets/peepthehorror.gif" alt="a" />
-<img src="assets/sparkleon.gif" alt="a" />
-<img src="assets/JermaStamp.gif" alt="a" /> 
-<img src="assets/luckystar.gif" /> 
+
+<img src="assets/greentypeo.gif" alt="a" />
+
+<img src="assets/heartbeattypeo.gif" alt="a" />
+
+<img src="assets/bjork.webp" alt="a" />
+
+<img src="assets/debut.gif" alt="a" />
+
+<img src="assets/hawaiiblinkie.gif" alt="a" />
+
+<img src="assets/willwood.gif" alt="a" />
+
+<img src="assets/butterflyrshoulder.gif" alt="a" />
+
 <img src="assets/triplebaka.gif" alt="a" />
-<img src="assets/mousebites.gif" alt="a" />
-<img src="assets/MC.gif" alt="a" />
-<img src="assets/eddsworld.gif" alt="a" />
-<img src="assets/tankmanfan.gif" alt="a" />
+
+<img src="assets/Toolbar.gif" alt="a" />
+
+<img src="assets/palette.webp" alt="a" />
+
+<img src="assets/My_Blinkie_CR_Milky_Way_Cookie.gif" alt="a" />
+
+<img src="assets/ifortnite.gif" alt="a" />
+
 <img src="assets/bluepikmin.gif" alt="a" />
+
+<img src="assets/brisketblinkie.gif" alt="a" />
+
+<img src="assets/aba.gif" alt="a" />
+
+<img src="assets/anotherpostal.webp" alt="a" />
+
+<img src="assets/postalblinkie.webp" alt="a" />
+
+<img src="assets/Sims.gif" alt="a" />
+
+<img src="assets/fnaf2.gif" alt="a" />
+
+<img src="assets/peepthehorror.gif" alt="a" />
+
+<img src="assets/sparkleon.gif" alt="a" />
+
+<img src="assets/JermaStamp.gif" alt="a" /> 
+
+<img src="assets/luckystar.gif" /> 
+
+<img src="assets/mousebites.gif" alt="a" />
+
+<img src="assets/MC.gif" alt="a" />
+
+<img src="assets/eddsworld.gif" alt="a" />
+
+<img src="assets/tankmanfan.gif" alt="a" />
+
 <img src="assets/beauty.gif" alt="a" />
+
 <img src="assets/ILovePurple.gif" alt="a" />
+
+<img src="assets/truestatement.gif" alt="a" />
+
 <img src="assets/candles.gif" alt="a" />
+
+<img src="assets/sueme.webp" alt="a" />
+
+<img src="assets/pixelwater.gif" alt="a" />
+
+<img src="assets/cement.gif" alt="a" />
+
+<img src="assets/askabtseals.gif" alt="a" />
+
+<img src="assets/iloveseals.gif" alt="a" />
+
+<br>
+
+<img src="assets/in2theblueagain.gif" alt="a" />
+<img src="assets/lettingthedaysgoby.gif" alt="a" />
+<img src="assets/onceinalifetimee.gif" alt="a" />
+
+
+
   
 </details>
 ✶· ─ · · ─ ·✶· ─ · · · ─ ·✶· ─ · · ─ ·✶· ─ · · ─ ·✶· ─ · · ─ ·✶
