@@ -244,6 +244,7 @@
 <img src="assets/accat.gif" alt="a" /> 
 <img src="assets/Bob.png" alt="a" />
 <img src="assets/fnaf.gif" alt="a" />
+ <img src="assets/opuss_stamp.png" alt="a" />
 <img src="assets/taiko.gif" alt="a" />
 <img src="assets/squidsisters.png" alt="a" />
 <img src="assets/Postal.png" alt="a" /> 
