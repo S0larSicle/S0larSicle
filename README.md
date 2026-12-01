@@ -17,7 +17,9 @@
   <br>
   · · ─ ·✶· ─ · ·
  <details>
-  <summary>𝗔𝗯𝗼𝘂𝘁 𝗺𝗲</summary>
+  <summary>𝗔𝗯𝗼𝘂𝘁 𝗺𝗲
+  <br>
+  <img src="assets/jermapixel.png" alt="a" /></summary>
 -My name is Leighton :D I'm 18 years old, soon to be 19 on January 27th.
    <br>
    <br>
