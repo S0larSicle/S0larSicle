@@ -284,10 +284,10 @@
 <img src="assets/RIL.gif" alt="a" />
  <img src="assets/talkingheads.png" alt="a" />
 <img src="assets/hawaii.gif" alt="a" />
-<img src="assets/peter.gif" alt="a" />
 <img src="assets/crystalpepsi.png" alt="a" />
 <img src="assets/purple.png" alt="a" />
 <img src="assets/speedpaint.gif" alt="a" />
+ <img src="assets/peter.gif" alt="a" />
 <img src="assets/OHHHH.gif" alt="a" />
 <img src="assets/homeless.gif" alt="a" />
  <img src="assets/mrbeast.webp" alt="a" />
