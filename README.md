@@ -217,10 +217,10 @@
 <img src="assets/seal.png" alt="a" /> 
 <img src="assets/seel.png" alt="a" /> 
 <img src="assets/seal.gif" alt="a" /> 
-  <img src="assets/sealcrawl.webp" alt="a" />
- <img src="assets/sealsnowstamp.webp" alt="a" />
- <img src="assets/ball.png" alt="a" />
- <img src="assets/cottonball.png" alt="a" />
+<img src="assets/sealcrawl.webp" alt="a" />
+<img src="assets/sealsnowstamp.webp" alt="a" />
+<img src="assets/ball.png" alt="a" />
+<img src="assets/cottonball.png" alt="a" />
 <img src="assets/MamegomaArm.png" alt="a" /> 
 <img src="assets/RainbowMamegoma.gif" alt="a" /> 
 <img src="assets/Stamp_Mamegoma_4.gif" alt="a" /> 
@@ -230,7 +230,7 @@
 <img src="assets/jerm.gif" alt="a" />
 <img src="assets/jermburg.gif" alt="a" /> 
 <img src="assets/jermaspin.webp" alt="a" />
-  <img src="assets/jermalogo.png" alt="a" />
+<img src="assets/jermalogo.png" alt="a" />
 <img src="assets/punch.webp" alt="a" />
 <img src="assets/sus.png" alt="a" /> 
 <img src="assets/Joel.gif" alt="a" /> 
@@ -238,19 +238,19 @@
 <img src="assets/rika.png" alt="a" />
 <img src="assets/renaa.gif" alt="a" /> 
 <img src="assets/ashley1.webp" alt="a" /> 
- <img src="assets/vib.png" alt="a" />
- <img src="assets/bald.png" alt="a" />
+<img src="assets/vib.png" alt="a" />
+<img src="assets/bald.png" alt="a" />
 <img src="assets/flan.gif" alt="a" />
 <img src="assets/accat.gif" alt="a" /> 
 <img src="assets/Bob.png" alt="a" />
 <img src="assets/fnaf.gif" alt="a" />
- <img src="assets/opuss_stamp.png" alt="a" />
 <img src="assets/taiko.gif" alt="a" />
 <img src="assets/squidsisters.png" alt="a" />
 <img src="assets/Postal.png" alt="a" /> 
 <img src="assets/Osu.png" alt="a" />
 <img src="assets/Gmod.png" alt="a" /> 
 <img src="assets/Faith.png" alt="a" /> 
+<img src="assets/opuss_stamp.png" alt="a" />
 <img src="assets/coral.webp" alt="a" />
 <img src="assets/ena.gif" alt="a" />
 <img src="assets/taski.webp" alt="a" />
@@ -266,9 +266,9 @@
 <img src="assets/Davidbyrne.webp" alt="a" />
 <img src="assets/talkingheads.png" alt="a" />
 <img src="assets/RIL.gif" alt="a" />
-  <img src="assets/hawaii.gif" alt="a" />
+<img src="assets/hawaii.gif" alt="a" />
 <img src="assets/peter.gif" alt="a" />
- <img src="assets/crystalpepsi.png" alt="a" />
+<img src="assets/crystalpepsi.png" alt="a" />
 <img src="assets/purple.png" alt="a" />
 <img src="assets/checkerboard.png" alt="a" />
 <img src="assets/genderfluid3.png" alt="a" />
@@ -278,7 +278,7 @@
 <img src="assets/OHHHH.gif" alt="a" />
 <img src="assets/homeless.gif" alt="a" />
 <img src="assets/tornadostamp.webp" alt="a" />
- <img src="assets/tornado.webp" alt="a" />
+<img src="assets/tornado.webp" alt="a" />
 <br>
 ...................................................................................................................................................................................................................
 <br>
