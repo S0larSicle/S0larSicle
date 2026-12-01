@@ -352,8 +352,6 @@
 <img src="assets/beauty.gif" alt="a" />
 <img src="assets/ILovePurple.gif" alt="a" />
 <img src="assets/candles.gif" alt="a" />
-
-<br>
   
 </details>
 ✶· ─ · · ─ ·✶· ─ · · · ─ ·✶· ─ · · ─ ·✶· ─ · · ─ ·✶· ─ · · ─ ·✶
