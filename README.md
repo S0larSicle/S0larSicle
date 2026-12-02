@@ -96,10 +96,7 @@
 </details>
 · · ─ ·✶· ─ · ·
 <details>
-  <summary>𝗜𝗻𝘁𝗲𝗿𝗲𝘀𝘁𝘀
-   <br>
-    
-(uncategorized for now)</summary>
+  <summary>𝗜𝗻𝘁𝗲𝗿𝗲𝘀𝘁𝘀</summary>
  ⋆⋅✧⋅⋆ ──── ⋆⋅✧⋅⋆ ──── ⋆⋅✧⋅⋆ ──── ⋆⋅✧⋅⋆ ──── ⋆⋅✧⋅⋆ 
 <br>
 [star * next to what I am interested in the most at the moment]
@@ -195,14 +192,19 @@
   <br>
   (more to be added) 
 </details>
-✶· ─ · · ─ ·✶· ─ · · · ─ ·✶· ─ · · ─ ·✶· ─ · · ─ ·✶· ─ · · ─ ·✶
+· · ─ ·✶· ─ · ·
 <br>
-<img src="assets/nomination.png" alt="a" />
+⋆｡𖦹°⭒˚｡⋆⁺˚⋆｡°✩₊
+<br>
+︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶
+<br>
+||<img src="assets/nomination.png" alt="a" />||
   <br>
   <sup>Thank you @pt-everypony ! </sup>
   <br>
-✶· ─ · · ─ ·✶· ─ · · · ─ ·✶· ─ · · ─ ·✶· ─ · · ─ ·✶· ─ · · ─ ·✶
+︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶
 <br>
+  ₊✩°｡⋆˚⁺⋆｡˚⭒°𖦹｡⋆
 <br>
 <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
