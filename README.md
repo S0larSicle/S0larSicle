@@ -195,16 +195,6 @@
   <br>
   (more to be added) 
 </details>
- ✶· ─ · · ─ ·✶· ─ · · · ─ ·✶· ─ · · ─ ·✶· ─ · · ─ ·✶· ─ · · ─ ·✶
-
-<br>
-<details>
-  <summary></summary>
-  <img src="assets/fatty.webp" alt="a" />
- <br>
- 😭😭😭😭😭😭
-</details>
-<br>
 ✶· ─ · · ─ ·✶· ─ · · · ─ ·✶· ─ · · ─ ·✶· ─ · · ─ ·✶· ─ · · ─ ·✶
 <br>
 <img src="assets/nomination.png" alt="a" />
@@ -609,6 +599,14 @@
   
 </details>
 ✶· ─ · · ─ ·✶· ─ · · · ─ ·✶· ─ · · ─ ·✶· ─ · · ─ ·✶· ─ · · ─ ·✶
+<br>
+<details>
+  <summary></summary>
+  <img src="assets/fatty.webp" alt="a" />
+ <br>
+ 😭😭😭😭😭😭
+</details>
+✶· ─ · · ─ ·✶· ─ · · · ─ ·✶· ─ · · ─ ·✶· ─ · · ─ ·✶· ─ · · ─ ·✶
  <br>
 </div>
 
@@ -620,6 +618,7 @@
   <br>
 ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈.⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈.⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. 
 </div>
+
 
 
 
