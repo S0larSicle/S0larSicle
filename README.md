@@ -8,14 +8,11 @@
 
 ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈.⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈.⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. 
 <div align="center">
-
-
- 
  <img src="https://komarev.com/ghpvc/?username=s0larsicle&color=blueviolet&flat&label=Skibidis" alt="Profile Views" /> 
   <br>
   <img src="assets/tumblr_940fdc6c541abcc4978428892b177ea7_49042773_100.webp" alt="a" />⠀⠀
 ⠀⠀⠀⠀⠀<img src="assets/tumblr_a4ec80b55fb9de7e1043ce3cce2d9f7a_bb40bdc9_100.webp" alt="b" />
-  <br>
+<br>
   ⊹₊꒷︶꒷꒦‧₊˚⊹ <a href="https://solarsicle.straw.page">𝙎𝙩𝙧𝙖𝙬</a> | <a href="https://passportdex.com/solarsicle">𝙋𝙖𝙨𝙨𝙥𝙤𝙧𝙩𝙙𝙚𝙭</a> | <a href="https://solarsicle.atabook.org/">𝘼𝙩𝙖</a> | <a href="https://colormytree.me/2026/01M8KFWWS2RPBD1HHH6BQS24WM">𝙏𝙧𝙚𝙚</a> ⊹₊꒷︶꒷꒦‧₊˚⊹
   <br>
   · · ─ ·✶· ─ · ·
@@ -198,7 +195,8 @@
   <br>
   (more to be added) 
 </details>
-· · ─ ·✶· ─ · · 
+ ✶· ─ · · ─ ·✶· ─ · · · ─ ·✶· ─ · · ─ ·✶· ─ · · ─ ·✶· ─ · · ─ ·✶
+
 <br>
 <details>
   <summary></summary>
@@ -206,6 +204,13 @@
  <br>
  😭😭😭😭😭😭
 </details>
+<br>
+✶· ─ · · ─ ·✶· ─ · · · ─ ·✶· ─ · · ─ ·✶· ─ · · ─ ·✶· ─ · · ─ ·✶
+<br>
+<img src="assets/nomination.png" alt="a" />
+  <br>
+  <sup>Thank you @pt-everypony ! </sup>
+  <br>
 ✶· ─ · · ─ ·✶· ─ · · · ─ ·✶· ─ · · ─ ·✶· ─ · · ─ ·✶· ─ · · ─ ·✶
 <br>
 <br>
@@ -605,9 +610,10 @@
 </details>
 ✶· ─ · · ─ ·✶· ─ · · · ─ ·✶· ─ · · ─ ·✶· ─ · · ─ ·✶· ─ · · ─ ·✶
  <br>
- <br>
 </div>
+
 <div align="center">
+ <br>
   ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈.⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈.⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. 
   <br>
 <img src="assets/jermiku.gif" alt="a" /> <img src="assets/vinesauce.gif" alt="a" /> <img src="assets/jerma.gif" alt="a" /> <img src="assets/dollhouse.gif" alt="a" />
