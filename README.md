@@ -8,6 +8,9 @@
 
 ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈.⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈.⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. 
 <div align="center">
+
+
+ 
  <img src="https://komarev.com/ghpvc/?username=s0larsicle&color=blueviolet&flat&label=Skibidis" alt="Profile Views" /> 
   <br>
   <img src="assets/tumblr_940fdc6c541abcc4978428892b177ea7_49042773_100.webp" alt="a" />⠀⠀
@@ -194,6 +197,14 @@
   **Collecting web graphics
   <br>
   (more to be added) 
+</details>
+· · ─ ·✶· ─ · · 
+<br>
+<details>
+  <summary></summary>
+  <img src="assets/fatty.webp" alt="a" />
+ <br>
+ 😭😭😭😭😭😭
 </details>
 ✶· ─ · · ─ ·✶· ─ · · · ─ ·✶· ─ · · ─ ·✶· ─ · · ─ ·✶· ─ · · ─ ·✶
 <br>
