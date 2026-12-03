@@ -328,8 +328,6 @@
 
 <img src="assets/mycat.png" alt="a" />
 
-<img src="assets/turtle.png" alt="a" />
-
 <img src="assets/pallascat.png" alt="a" />
 
 <img src="assets/silkie.png" alt="a" />
@@ -339,6 +337,8 @@
 <img src="assets/flyingcat.png" alt="a" />
 
 <img src="assets/weirdcat.png" alt="a" />
+
+<img src="assets/turtle.png" alt="a" />
 
 <img src="assets/jermba.png" alt="a" /> 
 
