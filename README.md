@@ -245,8 +245,6 @@
      ⠀⠀(eyestrain warning)</summary>
      <br>
 
-
-
 <img src="assets/nyancat.gif" alt="a" />
 
 <img src="assets/tornadostamp.webp" alt="a" />
@@ -321,7 +319,6 @@
 <img src="assets/Mamegoma2.gif" alt="a" /> 
 
 <img src="assets/Mamegoma.gif" alt="a" />
-
 
 <img src="assets/chinchilla.png" alt="a" />
 
@@ -447,19 +444,13 @@
 
 <img src="assets/3ds.gif" alt="a" />
 
-
-
 <img src="assets/deoxys.png" alt="a" />
 
 <img src="assets/bulbmin.gif" alt="a" />
 
 <img src="assets/louie.gif" alt="a" />
 
-
-
 <img src="assets/midna.gif" alt="a" />
-
-
 
 <img src="assets/ilovemyds.png" alt="a" />
 
@@ -569,6 +560,8 @@
 
 <img src="assets/ifortnite.gif" alt="a" />
 
+<img src="assets/shadow.gif" alt="a" />
+
 <img src="assets/bluepikmin.gif" alt="a" />
 
 <img src="assets/brisketblinkie.gif" alt="a" />
@@ -584,6 +577,8 @@
 <img src="assets/fnaf2.gif" alt="a" />
 
 <img src="assets/peepthehorror.gif" alt="a" />
+
+<img src="assets/evil-leafy.gif" alt="a" />
 
 <img src="assets/sparkleon.gif" alt="a" />
 
@@ -605,17 +600,39 @@
 
 <img src="assets/truestatement.gif" alt="a" />
 
+<img src="assets/ilovenight.gif" alt="a" />
+
 <img src="assets/candles.gif" alt="a" />
 
 <img src="assets/sueme.webp" alt="a" />
 
+<img src="assets/arcade-Floor.gif" alt="a" />
+
+<img src="assets/metalplatesblinkie.gif" alt="a" />
+
+<img src="assets/machine.gif" alt="a" />
+
 <img src="assets/pixelwater.gif" alt="a" />
+
+<img src="assets/bajablast.gif" alt="a" />
 
 <img src="assets/cement.gif" alt="a" />
 
 <img src="assets/askabtseals.gif" alt="a" />
 
 <img src="assets/iloveseals.gif" alt="a" />
+
+
+
+
+
+
+
+
+
+
+
+
 
 <br>
 
