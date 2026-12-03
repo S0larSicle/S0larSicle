@@ -24,9 +24,6 @@
    <br>
    <br>
    -I am American (I don't really want to be 😭)
- <br>
-   <br>
-   -I am genderfluid
    <br>
    <br>
 -I love seals, specifically harp seals. They are my favorite thing on planet earth
@@ -38,10 +35,7 @@
    -I'm generally friendly unless you decide to make drama out of nothing. I have more important things to deal with in my life.
    <br>
    <br>
-   -I like to draw, make bracelets, play games, edit, and decorate my room :D
-   <br>
-   <br>
-   -I suspect some mental issues but I will not list any until I am evaluated or diagnosed
+   -I like to draw, make bracelets, play games, edit, collect website graphics, and decorate my room :D
    <br>
    <br>
    -I have horrible eyesight
@@ -58,22 +52,19 @@
   -Manipulative people
   <br>
   <br>
-  -Low empaths (no offense)
-  <br>
-  <br> 
   -Radqueers
   <br>
   <br>
   -Paraphiles
   <br>
   <br>
-  -People who don't understand the concept of a life outside of ponytown.
+  -People who don't understand the concept of a life outside of ponytown
   <br>
   <br>
-  -People under 14 and people over 25. 
+  -People under 14 and people over 25
   <br>
   <br>
-  -Generally just be a decent person and don't be weird to me and I'll be fine with you. 
+  -Generally just be a decent person and don't be weird to me and I'll be fine with you
   <br>
   <br>
   (I am a very chill person but I've met some weirdooos on here.)
