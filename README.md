@@ -67,6 +67,9 @@
  <br>
  <br>
  -Friend requests, regardless of if I've talked to you, are completely fine with me
+  <br>
+  <br>
+  -I don't usually interact first
 </details>
  · · ─ ·✶· ─ · ·
  
