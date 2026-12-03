@@ -20,6 +20,7 @@
   <summary>𝗔𝗯𝗼𝘂𝘁 𝗺𝗲
   <br>
   <img src="assets/jermapixel.png" alt="a" /></summary>
+  <br>
 -My name is Leighton :D I'm 18 years old, soon to be 19 on January 27th.
    <br>
    <br>
@@ -41,8 +42,37 @@
    -I have horrible eyesight
 </details>
 · · ─ ·✶· ─ · ·
+ <details>
+  <summary>𝗣𝗼𝗻𝘆𝘁𝗼𝘄𝗻</summary>
+ <br>
+ -C+H is fine
+ <br>
+ <br>
+ -Inspo is fine just don't 1/1 copy
+ <br>
+ <br>
+ -I prefer not to be entirely covered but idrc I'm not paying attention half the time anyway
+ <br>
+ <br>
+ -Whisper me random things! I might not see it right away but I will see it eventually
+ <br>
+ <br>
+ -Spam is okay when it comes to whispers
+ <br>
+ <br>
+ -I'm usually at docks, spawn, or near bakery on safe server #1. I rotate between spots pretty often :D
+ <br>
+ <br>
+ -Don't take it personally if I "ignore" you
+ <br>
+ <br>
+ -Friend requests, regardless of if I've talked to you, are completely fine with me
+</details>
+ · · ─ ·✶· ─ · ·
+ 
 <details>
   <summary>𝗗𝗡𝗜</summary>
+ <br>
 -People who will use me as a therapist
   <br>
   <br>
@@ -73,6 +103,7 @@
 · · ─ ·✶· ─ · ·
 <details>
   <summary>𝗕𝗼𝘂𝗻𝗱𝗮𝗿𝗶𝗲𝘀</summary>
+ <br>
   -Please do not say you love me, even platonically. There's other ways to convey fondness.
   <br>
   <br>
@@ -88,99 +119,100 @@
 · · ─ ·✶· ─ · ·
 <details>
   <summary>𝗜𝗻𝘁𝗲𝗿𝗲𝘀𝘁𝘀</summary>
+ <br>
  ⋆⋅✧⋅⋆ ──── ⋆⋅✧⋅⋆ ──── ⋆⋅✧⋅⋆ ──── ⋆⋅✧⋅⋆ ──── ⋆⋅✧⋅⋆ 
 <br>
-[star * next to what I am interested in the most at the moment]
+[star ** next to what I am interested in the most at the moment]
 <br>
  ⋆⋅✧⋅⋆ ──── ⋆⋅✧⋅⋆ ──── ⋆⋅✧⋅⋆ ──── ⋆⋅✧⋅⋆ ──── ⋆⋅✧⋅⋆ 
   <br>
   <br>
   **Tornados (Can talk about these for hours)
-  <br>
+  <br><br>
   **Jerma985
-  <br>
+  <br><br>
   **Vinesauce
-  <br>
+  <br><br>
   **Opus Magnum
-  <br>
+  <br><br>
   **Oneyplays (I don't support Chris O'Neill)
-  <br>
+  <br><br>
   Postal 2
-  <br>
+  <br><br>
   **Osomatsu-San
-  <br>
+  <br><br>
   **Fact Attack Adventures
-  <br>
+  <br><br>
   Touhou
-  <br>
+  <br><br>
   Buckshot Fantasy
-  <br>
+  <br><br>
   Splatoon
-  <br>
+  <br><br>
   **Fortnite
-  <br>
+  <br><br>
   Deadpool
-  <br>
+  <br><br>
   Ena (love Ena Dream BBQ)
-  <br>
+  <br><br>
   **Garry's Mod
-  <br>
+  <br><br>
   Animal Crossing
-  <br>
+  <br><br>
   The Legend of Zelda (Breath of the Wild + Twilight Princess)
-  <br>
+  <br><br>
   Pikmin
-  <br>
+  <br><br>
   Osu!
-  <br>
+  <br><br>
   Taiko no Tatsujin
-  <br>
+  <br><br>
   FNAF
-  <br>
+  <br><br>
   Façade
-  <br>
+  <br><br>
   Class of 09 (not flip side.)
-  <br>
+  <br><br>
   Cookie Run Kingdom
-  <br>
+  <br><br>
   Mario 64 Ds port
-  <br>
+  <br><br>
   **Conspiricies and Whistleblowers
-  <br>
+  <br><br>
   **Prison stories
-  <br>
+  <br><br>
   *Higurashi + Umineko When They Cry
-  <br>
+  <br><br>
   Scribblenauts
-  <br>
+  <br><br>
   **Girls Last Tour
-  <br>
+  <br><br>
   Serial Experiments Lain
-  <br>
+  <br><br>
   Yo-Kai Watch
-  <br>
+  <br><br>
   Eddsworld
-  <br>
+  <br><br>
   Black Mirror
-  <br>
+  <br><br>
   Moral Orel
-  <br>
+  <br><br>
   House MD
-  <br>
+  <br><br>
   Saiki K
-  <br>
+  <br><br>
   Kill Bill
-  <br>
+  <br><br>
   JoJo's Bizarre Adventure
-  <br>
+  <br><br>
   Death Note
-  <br>
+  <br><br>
   **Dead Kennedys 
-  <br>
+  <br><br>
   **Ska music (Madness + The Specials)
-  <br>
+  <br><br>
   **Collecting web graphics
-  <br>
+  <br><br>
   (more to be added) 
 </details>
 · · ─ ·✶· ─ · ·
