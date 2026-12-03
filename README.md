@@ -30,7 +30,7 @@
 -I love seals, specifically harp seals. They are my favorite thing on planet earth
    <br>
    <br>
-   -My dream is to work in the medical field. I plan to go into Phlebotomy or Pharmacy work :D
+   -My dream is to work in the medical field. I plan to go into Phlebotomy or Pharmacy :D
    <br>
    <br>
    -I'm generally friendly unless you decide to make drama out of nothing. I have more important things to deal with in my life.
