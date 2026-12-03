@@ -588,6 +588,8 @@
 
 <img src="assets/mousebites.gif" alt="a" />
 
+<img src="assets/sueme.webp" alt="a" />
+
 <img src="assets/MC.gif" alt="a" />
 
 <img src="assets/eddsworld.gif" alt="a" />
@@ -603,8 +605,6 @@
 <img src="assets/ilovenight.gif" alt="a" />
 
 <img src="assets/candles.gif" alt="a" />
-
-<img src="assets/sueme.webp" alt="a" />
 
 <img src="assets/arcade-Floor.gif" alt="a" />
 
