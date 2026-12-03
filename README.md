@@ -224,7 +224,7 @@
 <br>
 ︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶
 <br>
-||<img src="assets/nomination.png" alt="a" />||
+⌇ ⌇⠀<img src="assets/nomination.png" alt="a" />⠀⌇ ⌇
   <br>
   <sup>Thank you @pt-everypony ! </sup>
   <br>
