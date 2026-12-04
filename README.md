@@ -281,7 +281,7 @@
 <img src="assets/factystampy.png" alt="a" />
 
 <img src="assets/spaghetti.gif" alt="a" />
-<br><br>
+
 <img src="assets/waow.png" alt="a" />
 
 <img src="assets/seal.png" alt="a" /> 
