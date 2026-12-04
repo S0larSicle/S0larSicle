@@ -43,6 +43,23 @@
 </details>
 · · ─ ·✶· ─ · ·
  <details>
+  <summary>𝗡𝗼𝗺𝗶𝗻𝗮𝘁𝗶𝗼𝗻𝘀</summary>
+⋆｡𖦹°⭒˚｡⋆⁺˚⋆｡°✩₊
+<br>
+︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶
+<br>
+┆ <img src="assets/nomination.png" alt="a" /> ┆
+<br>
+┆ <img src="assets/nomination2.png" alt="a" /> ┆
+  <br>
+  <sup>Thank you @pt-everypony + @pony-town-nominations ! </sup>
+  <br>
+︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶
+<br>
+  ₊✩°｡⋆˚⁺⋆｡˚⭒°𖦹｡⋆
+  </details>
+  · · ─ ·✶· ─ · ·
+ <details>
   <summary>𝗣𝗼𝗻𝘆𝘁𝗼𝘄𝗻</summary>
  <br>
  -C+H is fine
@@ -221,20 +238,7 @@
   (more to be added) 
 </details>
 · · ─ ·✶· ─ · ·
-<br>
-⋆｡𖦹°⭒˚｡⋆⁺˚⋆｡°✩₊
-<br>
-︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶
-<br>
-┆ <img src="assets/nomination.png" alt="a" /> ┆
-<br>
-┆ <img src="assets/nomination2.png" alt="a" /> ┆
-  <br>
-  <sup>Thank you @pt-everypony + @pony-town-nominations ! </sup>
-  <br>
-︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶
-<br>
-  ₊✩°｡⋆˚⁺⋆｡˚⭒°𖦹｡⋆
+
 <br>
 <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
