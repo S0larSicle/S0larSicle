@@ -15,7 +15,7 @@
 <br>
   ⊹₊꒷︶꒷꒦‧₊˚⊹ <a href="https://solarsicle.straw.page">𝙎𝙩𝙧𝙖𝙬</a> | <a href="https://passportdex.com/solarsicle">𝙋𝙖𝙨𝙨𝙥𝙤𝙧𝙩𝙙𝙚𝙭</a> | <a href="https://solarsicle.atabook.org/">𝘼𝙩𝙖</a> | <a href="https://colormytree.me/2026/01M8KFWWS2RPBD1HHH6BQS24WM">𝙏𝙧𝙚𝙚</a> ⊹₊꒷︶꒷꒦‧₊˚⊹
   <br>
-  · · ─ ·✶· ─ · ·
+✶· ─ · · ─ ·✶· ─ · · · ─ ·✶· ─ · · ─ ·✶· ─ · · ─ ·✶· ─ · · ─ ·✶ 
  <details>
   <summary>𝗔𝗯𝗼𝘂𝘁 𝗺𝗲
   <br>
@@ -652,7 +652,7 @@
 
   
 </details>
-✶· ─ · · ─ ·✶· ─ · · · ─ ·✶· ─ · · ─ ·✶· ─ · · ─ ·✶· ─ · · ─ ·✶
+· · ─ ·✶· ─ · · 
 <br>
 <details>
   <summary></summary>
