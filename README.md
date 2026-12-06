@@ -53,11 +53,13 @@
 <br>
 ︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶
 <br>
-┆ <img src="assets/nomination.png" alt="a" /> ┆
+┆ <img src="assets/christmas.png" alt="a" /> ┆
 <br>
 ┆ <img src="assets/nomination2.png" alt="a" /> ┆
   <br>
-  <sup>Thank you @pt-everypony + @pony-town-nominations ! </sup>
+┆  <img src="assets/nomination.png" alt="a" /> ┆
+  <br>
+  <sup>Thank you @pt-of-christmas + @pony-town-nominations + @pt-everypony ! </sup>
   <br>
 ︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶
 <br>
