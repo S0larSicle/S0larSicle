@@ -16,8 +16,6 @@
   <img src="assets/tumblr_940fdc6c541abcc4978428892b177ea7_49042773_100.webp" alt="a" />⠀⠀
 ⠀⠀⠀⠀⠀<img src="assets/tumblr_a4ec80b55fb9de7e1043ce3cce2d9f7a_bb40bdc9_100.webp" alt="b" />
 <br>
-✶· ─ · · ─ ·✶· ─ · · · ─ ·✶· ─ · · ─ ·✶· ─ · · ─ ·✶· ─ · · ─ ·✶ 
-<br>
   ⊹₊꒷︶꒷꒦‧₊˚⊹ <a href="https://solarsicle.straw.page">𝙎𝙩𝙧𝙖𝙬</a> | <a href="https://passportdex.com/solarsicle">𝙋𝙖𝙨𝙨𝙥𝙤𝙧𝙩𝙙𝙚𝙭</a> | <a href="https://solarsicle.atabook.org/">𝘼𝙩𝙖</a> | <a href="https://colormytree.me/2026/01M8KFWWS2RPBD1HHH6BQS24WM">𝙏𝙧𝙚𝙚</a> ⊹₊꒷︶꒷꒦‧₊˚⊹
   <br>
 ✶· ─ · · ─ ·✶· ─ · · · ─ ·✶· ─ · · ─ ·✶· ─ · · ─ ·✶· ─ · · ─ ·✶ 
@@ -46,17 +44,27 @@
    <br>
    -I have horrible eyesight
 </details>
-<div align="center">
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-· · ─ ·✶· ─ · · 
-
-<details>
-<summary>𝗣𝗼𝗻𝘆𝘁𝗼𝘄𝗻</summary>
+· · ─ ·✶· ─ · ·
+ <details>
+  <summary>𝗡𝗼𝗺𝗶𝗻𝗮𝘁𝗶𝗼𝗻𝘀</summary>
+⋆｡𖦹°⭒˚｡⋆⁺˚⋆｡°✩₊
 <br>
+︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶
+<br>
+┆ <img src="assets/nomination.png" alt="a" /> ┆
+<br>
+┆ <img src="assets/nomination2.png" alt="a" /> ┆
+  <br>
+  <sup>Thank you @pt-everypony + @pony-town-nominations ! </sup>
+  <br>
+︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶
+<br>
+  ₊✩°｡⋆˚⁺⋆｡˚⭒°𖦹｡⋆
+  </details>
+  · · ─ ·✶· ─ · ·
+ <details>
+  <summary>𝗣𝗼𝗻𝘆𝘁𝗼𝘄𝗻</summary>
+ <br>
  -C+H is fine
  <br>
  <br>
@@ -86,12 +94,11 @@
   <br>
   -I don't usually interact first
 </details>
-
-· · ─ ·✶· ─ · · 
+ · · ─ ·✶· ─ · ·
 
 <details>
-<summary>𝗗𝗡𝗜</summary>
-<br>
+  <summary>𝗗𝗡𝗜</summary>
+ <br>
 -People who will use me as a therapist
   <br>
   <br>
@@ -119,11 +126,9 @@
   (I am a very chill person but I've met some weirdooos on here.)
 
 </details>
-
-· · ─ ·✶· ─ · · 
-
+· · ─ ·✶· ─ · ·
 <details>
-<summary>𝗕𝗼𝘂𝗻𝗱𝗮𝗿𝗶𝗲𝘀</summary>
+  <summary>𝗕𝗼𝘂𝗻𝗱𝗮𝗿𝗶𝗲𝘀</summary>
  <br>
   -Please do not say you love me, even platonically. There's other ways to convey fondness.
   <br>
@@ -137,38 +142,15 @@
   -If I was to add you on another app, don't spam me.
   <br>
 </details>
-
-· · ─ ·✶· ─ · · 
-
-</td>
-<td width="50%" valign="top">
-
-· · ─ ·✶· ─ · · 
-
+· · ─ ·✶· ─ · ·
 <details>
-<summary>𝗡𝗼𝗺𝗶𝗻𝗮𝘁𝗶𝗼𝗻𝘀</summary>
- ⋆｡𖦹°⭒˚｡⋆⁺˚⋆｡°✩₊
-<br>
-⊹︶︶୨୧︶︶⊹
-<br>
- <img src="assets/nomination.png" alt="a" /> 
-<br>
- <img src="assets/nomination2.png" alt="a" /> 
-  <br>
-  <sup>Thank you @pt-everypony + @pony-town-nominations ! </sup>
-  <br>
-⊹︶︶୨୧︶︶⊹
-<br>
-  ₊✩°｡⋆˚⁺⋆｡˚⭒°𖦹｡⋆
-</details>
-
-· · ─ ·✶· ─ · · 
-
-<details>
-<summary>𝗜𝗻𝘁𝗲𝗿𝗲𝘀𝘁𝘀</summary>
+  <summary>𝗜𝗻𝘁𝗲𝗿𝗲𝘀𝘁𝘀</summary>
+ <br>
+ ⋆⋅✧⋅⋆ ──── ⋆⋅✧⋅⋆ ──── ⋆⋅✧⋅⋆ ──── ⋆⋅✧⋅⋆ ──── ⋆⋅✧⋅⋆ 
 <br>
 [star ** next to what I am interested in the most at the moment]
 <br>
+ ⋆⋅✧⋅⋆ ──── ⋆⋅✧⋅⋆ ──── ⋆⋅✧⋅⋆ ──── ⋆⋅✧⋅⋆ ──── ⋆⋅✧⋅⋆ 
   <br>
   <br>
   **Tornados (Can talk about these for hours)
@@ -261,11 +243,9 @@
   <br><br>
   (more to be added) 
 </details>
-
-· · ─ ·✶· ─ · · 
-
+· · ─ ·✶· ─ · ·
 <details>
-<summary>𝗕𝗼𝗻𝗴𝗼 𝗰𝗮𝘁</summary>
+  <summary>𝗕𝗼𝗻𝗴𝗼 𝗰𝗮𝘁</summary>
  <br>
  (click him NOW and fork my readme to add him to yours)
  <br>
@@ -275,15 +255,8 @@
     <img src="https://bongo.cat/meta/thumbnail.png" width="200" height="150">
   </a>  
 </p>
-</details>
+· · ─ ·✶· ─ · ·
 
-· · ─ ·✶· ─ · · 
-
-</td>
-</tr>
-</table>
-✶· ─ · · ─ ·✶· ─ · · · ─ ·✶· ─ · · ─ ·✶· ─ · · ─ ·✶· ─ · · ─ ·✶ 
-</div>
 <br>
 <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
@@ -310,7 +283,7 @@
 
 <br>
 <br>
- 
+
 <img src="assets/Eddsworld.png" alt="a" />
 
 <img src="assets/BestOfCory.gif" alt="a" />
@@ -344,9 +317,9 @@
 <img src="assets/cottonball.png" alt="a" />
 
  <img src="assets/grub.png" alt="a" />
- 
+
  <img src="assets/sealbite.png" alt="a" />
- 
+
  <img src="assets/sadwetseal.png" alt="a" />
 
 <img src="assets/sealboop.gif" alt="a" />
@@ -358,9 +331,9 @@
 <img src="assets/loveharpseal.png" alt="a" />
 
 <img src="assets/loveseal.png" alt="a" />
- 
+
  <img src="assets/sealthing.webp" alt="a" />
- 
+
  <img src="assets/mamegomababi.png" alt="a" />
 
 <img src="assets/MamegomaArm.png" alt="a" /> 
@@ -695,7 +668,7 @@
 
 
 
-  
+
 </details>
 · · ─ ·✶· ─ · · 
 <br>
@@ -717,10 +690,6 @@
   <br>
 ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈.⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈.⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. 
 </div>
-
-
-
-
 
 
 
