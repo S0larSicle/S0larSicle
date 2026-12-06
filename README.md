@@ -287,7 +287,7 @@
 <img src="assets/tacnayn.gif" alt="a" />
 
 <br>
-<br>
+
 
 <img src="assets/Eddsworld.png" alt="a" />
 
@@ -379,9 +379,17 @@
 
 <img src="assets/jermaspin.webp" alt="a" />
 
+<img src="assets/rainbowsusguy.gif" alt="a" />
+
+<img src="assets/susguy.gif" alt="a" />
+
+
+
 <img src="assets/punch.webp" alt="a" />
 
 <img src="assets/sus.png" alt="a" /> 
+
+<img src="assets/whentheimposterissus.png" alt="a" />
 
 <img src="assets/jermalogo.png" alt="a" />
 
@@ -543,6 +551,8 @@
 
 <img src="assets/sad.webp" alt="a" />
 
+<br>
+
 
 
 
@@ -591,6 +601,8 @@
 
 <img src="assets/ifortnite.gif" alt="a" />
 
+<img src="assets/ena.webp" alt="a" />
+
 <img src="assets/shadow.gif" alt="a" />
 
 <img src="assets/bluepikmin.gif" alt="a" />
@@ -629,6 +641,8 @@
 
 <img src="assets/beauty.gif" alt="a" />
 
+<img src="assets/ibispaint.webp" alt="a" />
+
 <img src="assets/ILovePurple.gif" alt="a" />
 
 <img src="assets/truestatement.gif" alt="a" />
@@ -647,6 +661,8 @@
 
 <img src="assets/bajablast.gif" alt="a" />
 
+<img src="assets/blinkie.wiki.gif" alt="a" />
+
 <img src="assets/cement.gif" alt="a" />
 
 <img src="assets/askabtseals.gif" alt="a" />
@@ -654,6 +670,16 @@
 <img src="assets/iloveseals.gif" alt="a" />
 
 
+
+
+
+
+
+<br>
+<br>
+<img src="assets/in2theblueagain.gif" alt="a" />
+<img src="assets/lettingthedaysgoby.gif" alt="a" />
+<img src="assets/onceinalifetimee.gif" alt="a" />
 
 
 
@@ -667,9 +693,7 @@
 
 <br>
 
-<img src="assets/in2theblueagain.gif" alt="a" />
-<img src="assets/lettingthedaysgoby.gif" alt="a" />
-<img src="assets/onceinalifetimee.gif" alt="a" />
+
 
 
 
