@@ -2,7 +2,7 @@
 <div align="center">
 
 ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈.⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈.⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. 
-<img src="assets/facty.gif" alt="a" /> <img src="assets/miku.gif" alt="a" /> <img src="assets/cirno.gif" alt="a" /> <img src="assets/ashwa.gif" alt="a" /> 
+<img src="assets/factyfacty.gif" alt="a" /> <img src="assets/mikumiku.gif" alt="a" /> <img src="assets/cirnoo.gif" alt="a" /> <img src="assets/greenfacty.gif" alt="a" /> 
 
 </div>
 
@@ -691,7 +691,7 @@
  <br>
   ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈.⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈.⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. 
   <br>
-<img src="assets/jermiku.gif" alt="a" /> <img src="assets/vinesauce.gif" alt="a" /> <img src="assets/jerma.gif" alt="a" /> <img src="assets/dollhouse.gif" alt="a" />
+<img src="assets/jermiku.gif" alt="a" /> <img src="assets/vinesauce.gif" alt="a" /> <img src="assets/rainbow.gif" alt="a" /> <img src="assets/postaldudepony.gif" alt="a" />
   <br>
 ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈.⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈.⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. 
 </div>
