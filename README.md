@@ -44,27 +44,17 @@
    <br>
    -I have horrible eyesight
 </details>
-· · ─ ·✶· ─ · ·
- <details>
-  <summary>𝗡𝗼𝗺𝗶𝗻𝗮𝘁𝗶𝗼𝗻𝘀</summary>
-⋆｡𖦹°⭒˚｡⋆⁺˚⋆｡°✩₊
+<div align="center">
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+· · ─ ·✶· ─ · · 
+
+<details>
+<summary>𝗣𝗼𝗻𝘆𝘁𝗼𝘄𝗻</summary>
 <br>
-︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶
-<br>
-┆ <img src="assets/nomination.png" alt="a" /> ┆
-<br>
-┆ <img src="assets/nomination2.png" alt="a" /> ┆
-  <br>
-  <sup>Thank you @pt-everypony + @pony-town-nominations ! </sup>
-  <br>
-︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶
-<br>
-  ₊✩°｡⋆˚⁺⋆｡˚⭒°𖦹｡⋆
-  </details>
-  · · ─ ·✶· ─ · ·
- <details>
-  <summary>𝗣𝗼𝗻𝘆𝘁𝗼𝘄𝗻</summary>
- <br>
  -C+H is fine
  <br>
  <br>
@@ -94,11 +84,12 @@
   <br>
   -I don't usually interact first
 </details>
- · · ─ ·✶· ─ · ·
- 
+
+· · ─ ·✶· ─ · · 
+
 <details>
-  <summary>𝗗𝗡𝗜</summary>
- <br>
+<summary>𝗗𝗡𝗜</summary>
+<br>
 -People who will use me as a therapist
   <br>
   <br>
@@ -126,9 +117,11 @@
   (I am a very chill person but I've met some weirdooos on here.)
 
 </details>
-· · ─ ·✶· ─ · ·
+
+· · ─ ·✶· ─ · · 
+
 <details>
-  <summary>𝗕𝗼𝘂𝗻𝗱𝗮𝗿𝗶𝗲𝘀</summary>
+<summary>𝗕𝗼𝘂𝗻𝗱𝗮𝗿𝗶𝗲𝘀</summary>
  <br>
   -Please do not say you love me, even platonically. There's other ways to convey fondness.
   <br>
@@ -142,15 +135,38 @@
   -If I was to add you on another app, don't spam me.
   <br>
 </details>
-· · ─ ·✶· ─ · ·
+
+· · ─ ·✶· ─ · · 
+
+</td>
+<td width="50%" valign="top">
+
+· · ─ ·✶· ─ · · 
+
 <details>
-  <summary>𝗜𝗻𝘁𝗲𝗿𝗲𝘀𝘁𝘀</summary>
- <br>
- ⋆⋅✧⋅⋆ ──── ⋆⋅✧⋅⋆ ──── ⋆⋅✧⋅⋆ ──── ⋆⋅✧⋅⋆ ──── ⋆⋅✧⋅⋆ 
+<summary>𝗡𝗼𝗺𝗶𝗻𝗮𝘁𝗶𝗼𝗻𝘀</summary>
+ ⋆｡𖦹°⭒˚｡⋆⁺˚⋆｡°✩₊
+<br>
+︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶
+<br>
+┆ <img src="assets/nomination.png" alt="a" /> ┆
+<br>
+┆ <img src="assets/nomination2.png" alt="a" /> ┆
+  <br>
+  <sup>Thank you @pt-everypony + @pony-town-nominations ! </sup>
+  <br>
+︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶
+<br>
+  ₊✩°｡⋆˚⁺⋆｡˚⭒°𖦹｡⋆
+</details>
+
+· · ─ ·✶· ─ · · 
+
+<details>
+<summary>𝗜𝗻𝘁𝗲𝗿𝗲𝘀𝘁𝘀</summary>
 <br>
 [star ** next to what I am interested in the most at the moment]
 <br>
- ⋆⋅✧⋅⋆ ──── ⋆⋅✧⋅⋆ ──── ⋆⋅✧⋅⋆ ──── ⋆⋅✧⋅⋆ ──── ⋆⋅✧⋅⋆ 
   <br>
   <br>
   **Tornados (Can talk about these for hours)
@@ -243,9 +259,11 @@
   <br><br>
   (more to be added) 
 </details>
-· · ─ ·✶· ─ · ·
+
+· · ─ ·✶· ─ · · 
+
 <details>
-  <summary>𝗕𝗼𝗻𝗴𝗼 𝗰𝗮𝘁</summary>
+<summary>𝗕𝗼𝗻𝗴𝗼 𝗰𝗮𝘁</summary>
  <br>
  (click him NOW and fork my readme to add him to yours)
  <br>
@@ -256,8 +274,14 @@
   </a>  
 </p>
 </details>
-· · ─ ·✶· ─ · ·
 
+· · ─ ·✶· ─ · · 
+
+</td>
+</tr>
+</table>
+
+</div>
 <br>
 <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
