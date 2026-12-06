@@ -8,7 +8,8 @@
 
 ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈.⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈.⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. 
 <div align="center">
- <img src="https://komarev.com/ghpvc/?username=s0larsicle&color=blueviolet&flat&label=Skibidis" alt="Profile Views" /> 
+ <img src="https://komarev.com/ghpvc/?username=s0larsicle&color=blueviolet&flat&label=Skibidis" alt="Profile Views" /> <img src="https://dcbadge.limes.pink/api/shield/540717376262635540?style=flat-square" />
+
   <br>
   <img src="assets/tumblr_940fdc6c541abcc4978428892b177ea7_49042773_100.webp" alt="a" />⠀⠀
 ⠀⠀⠀⠀⠀<img src="assets/tumblr_a4ec80b55fb9de7e1043ce3cce2d9f7a_bb40bdc9_100.webp" alt="b" />
