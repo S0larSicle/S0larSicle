@@ -244,6 +244,19 @@
   (more to be added) 
 </details>
 · · ─ ·✶· ─ · ·
+<details>
+  <summary>𝗕𝗼𝗻𝗴𝗼 𝗰𝗮𝘁</summary>
+ <br>
+ (click him NOW and fork my readme to add him to yours)
+ <br>
+ <br>
+<p align="center">
+  <a href="https://bongo.cat">
+    <img src="https://bongo.cat/meta/thumbnail.png" width="200" height="150">
+  </a>  
+</p></div>
+</details>
+· · ─ ·✶· ─ · ·
 
 <br>
 <p align="center">
