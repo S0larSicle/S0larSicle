@@ -65,6 +65,9 @@
  -C+H is fine
  <br>
  <br>
+  -I use dude, bruh, and bro in a neutral way
+  <br>
+  <br>
  -Inspo is fine just don't 1/1 copy
  <br>
  <br>
