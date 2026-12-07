@@ -711,11 +711,11 @@
 
 <div align="center">
  <br>
- <img src="assets/dividerstars.webp" alt="a" width="500" height="38"><img src="assets/dividerstars.webp" alt="a" width="500" height="38">
+ ═════════════════════════════════════════════════════════════════════════════════════
   <br>
 <img src="assets/jermiku.gif" alt="a" /> <img src="assets/vinesauce.gif" alt="a" /> <img src="assets/cielciel.gif" alt="a" /> <img src="assets/postaldudepony.gif" alt="a" />
   <br>
-<img src="assets/dividerstars.webp" alt="a" width="500" height="38"><img src="assets/dividerstars.webp" alt="a" width="500" height="38">
+═════════════════════════════════════════════════════════════════════════════════════
 </div>
 
 
