@@ -239,7 +239,7 @@
   <br><br>
   Death Note
   <br><br>
-  **Dead Kennedys 
+  **Dead Kennedys  
   <br><br>
   **Ska music (Madness + The Specials)
   <br><br>
