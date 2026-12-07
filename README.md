@@ -1,12 +1,10 @@
 <sup>best viewed on pc! / star my repository! </sup>
 <div align="center">
-
-⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈.⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈.⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. 
+ <img src="assets/dividerstars.webp" alt="a" width="500" height="38"><img src="assets/dividerstars.webp" alt="a" width="500" height="38">
 <img src="assets/factyfacty.gif" alt="a" /> <img src="assets/mikumiku.gif" alt="a" /> <img src="assets/cirnoo.gif" alt="a" /> <img src="assets/greenfacty.gif" alt="a" /> 
-
+<img src="assets/dividerstars.webp" alt="a" width="500" height="38"><img src="assets/dividerstars.webp" alt="a" width="500" height="38">
 </div>
 
-⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈.⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈.⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. 
 <div align="center">
  <img src="https://komarev.com/ghpvc/?username=s0larsicle&color=blueviolet&flat&label=Skibidis" alt="Profile Views" /> 
  <br>
@@ -713,11 +711,11 @@
 
 <div align="center">
  <br>
-  ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈.⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈.⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. 
+ <img src="assets/dividerstars.webp" alt="a" width="500" height="38"><img src="assets/dividerstars.webp" alt="a" width="500" height="38">
   <br>
 <img src="assets/jermiku.gif" alt="a" /> <img src="assets/vinesauce.gif" alt="a" /> <img src="assets/cielciel.gif" alt="a" /> <img src="assets/postaldudepony.gif" alt="a" />
   <br>
-⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈.⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈.⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. ⠈. 
+<img src="assets/dividerstars.webp" alt="a" width="500" height="38"><img src="assets/dividerstars.webp" alt="a" width="500" height="38">
 </div>
 
 
