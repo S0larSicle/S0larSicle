@@ -1,8 +1,8 @@
 <sup>best viewed on pc! / star my repository! </sup>
 <div align="center">
- <img src="assets/dividerstars.webp" alt="a" width="400" height="38"><img src="assets/dividerstars.webp" alt="a" width="400" height="38">
+══════════════════════════════════════════════════════════════════════════════════════════
 <img src="assets/factyfacty.gif" alt="a" /> <img src="assets/mikumiku.gif" alt="a" /> <img src="assets/cirnoo.gif" alt="a" /> <img src="assets/greenfacty.gif" alt="a" /> 
-<img src="assets/dividerstars.webp" alt="a" width="4400" height="38"><img src="assets/dividerstars.webp" alt="a" width="400" height="38">
+══════════════════════════════════════════════════════════════════════════════════════════
 </div>
 
 <div align="center">
