@@ -2,7 +2,6 @@
 <br>
 ![header](https://capsule-render.vercel.app/api?type=waving&color=575757&height=100&section=header)
 <br>
-
 <div align="center">
 ═════════════════════════════════════════════════════════════════════════════════════
 <img src="assets/factyfacty.gif" alt="a" /> <img src="assets/mikumiku.gif" alt="a" /> <img src="assets/cirnoo.gif" alt="a" /> <img src="assets/greenfacty.gif" alt="a" /> 
