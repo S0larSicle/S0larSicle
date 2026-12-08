@@ -1,6 +1,5 @@
-![header](https://capsule-render.vercel.app/api?type=waving&color=8D62F0&height=100&section=header)
+![header](https://capsule-render.vercel.app/api?type=waving&color=2D2D2E&height=100&section=header)
 <br>
-
 <sup>best viewed on pc! / star my repository! </sup>
 <div align="center">
 ═════════════════════════════════════════════════════════════════════════════════════
