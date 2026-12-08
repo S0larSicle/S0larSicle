@@ -1,4 +1,4 @@
-![header](https://capsule-render.vercel.app/api?type=waving&color=2D2D2E&height=100&section=header)
+![header](https://capsule-render.vercel.app/api?type=waving&color=575757&height=100&section=header)
 <br>
 <sup>best viewed on pc! / star my repository! </sup>
 <div align="center">
