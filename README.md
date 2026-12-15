@@ -681,37 +681,13 @@
 <img src="assets/lettingthedaysgoby.gif" alt="a" />
 <img src="assets/onceinalifetimee.gif" alt="a" />
 
-
-
-
-
-
-
-
-
-
-
 <br>
 
-
-
-
-
-
-</details>
-· · ─ ·✶· ─ · · 
-<br>
-<details>
-  <summary></summary>
-  <img src="assets/fatty.webp" alt="a" />
- <br>
- 😭😭😭😭😭😭
-</details>
-✶· ─ · · ─ ·✶· ─ · · · ─ ·✶· ─ · · ─ ·✶· ─ · · ─ ·✶· ─ · · ─ ·✶
  <br>
 </div>
 
 <div align="center">
+ ✶· ─ · · ─ ·✶· ─ · · · ─ ·✶· ─ · · ─ ·✶· ─ · · ─ ·✶· ─ · · ─ ·✶
  <br>
  ═════════════════════════════════════════════════════════════════════════════════════
   <br>
