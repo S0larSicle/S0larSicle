@@ -20,6 +20,13 @@
   ⊹₊꒷︶꒷꒦‧₊˚⊹ <a href="https://solarsicle.straw.page">𝙎𝙩𝙧𝙖𝙬</a> | <a href="https://passportdex.com/solarsicle">𝙋𝙖𝙨𝙨𝙥𝙤𝙧𝙩𝙙𝙚𝙭</a> | <a href="https://solarsicle.atabook.org/">𝘼𝙩𝙖</a> | <a href="https://colormytree.me/2026/01M8KFWWS2RPBD1HHH6BQS24WM">𝙏𝙧𝙚𝙚</a> ⊹₊꒷︶꒷꒦‧₊˚⊹
   <br>
 ✶· ─ · · ─ ·✶· ─ · · · ─ ·✶· ─ · · ─ ·✶· ─ · · ─ ·✶· ─ · · ─ ·✶ 
+<br>
+<p align="center">
+  <a href="https://github.com/kittinan/spotify-github-profile">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=ku9zuq1m7tug3zpnt1edqpfsz&cover_image=true&theme=novatorem&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=8000ff&bar_color_cover=false">
+  </a>
+</p>
+✶· ─ · · ─ ·✶· ─ · · · ─ ·✶· ─ · · ─ ·✶· ─ · · ─ ·✶· ─ · · ─ ·✶ 
  <details>
   <summary>𝗔𝗯𝗼𝘂𝘁 𝗺𝗲
   <br>
@@ -261,14 +268,6 @@
   </a>  
 </p>
 </details>
-· · ─ ·✶· ─ · ·
-
-<br>
-<p align="center">
-  <a href="https://github.com/kittinan/spotify-github-profile">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=ku9zuq1m7tug3zpnt1edqpfsz&cover_image=true&theme=novatorem&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=8000ff&bar_color_cover=false">
-  </a>
-</p>
 ✶· ─ · · ─ ·✶· ─ · · · ─ ·✶· ─ · · ─ ·✶· ─ · · ─ ·✶· ─ · · ─ ·✶
 <br>
 <details>
