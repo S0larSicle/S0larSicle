@@ -63,9 +63,11 @@
 <br>
 ┆ <img src="assets/nomination2.png" alt="a" /> ┆
   <br>
+  ┆ <img src="assets/nomination3.png" alt="a" /> ┆
+  <br>
 ┆  <img src="assets/nomination.png" alt="a" /> ┆
   <br>
-  <sup>Thank you @pt-of-christmas + @pony-town-nominations + @pt-everypony ! </sup>
+  <sup>Thank you @pt-of-christmas + @pony-town-nominations + @pt-ship-nominations + @pt-everypony ! </sup>
   <br>
 ︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶
 <br>
@@ -373,6 +375,8 @@
 
 <img src="assets/jermba.png" alt="a" /> 
 
+ <img src="assets/nameyourprice.png" alt="a" />
+ 
 <img src="assets/jerm.gif" alt="a" />
 
 <img src="assets/jermburg.gif" alt="a" /> 
@@ -382,8 +386,6 @@
 <img src="assets/rainbowsusguy.gif" alt="a" />
 
 <img src="assets/susguy.gif" alt="a" />
-
-
 
 <img src="assets/punch.webp" alt="a" />
 
@@ -397,9 +399,15 @@
 
 <img src="assets/nippa.gif" alt="a" /> 
 
+<img src="assets/iloverika.png" alt="a" />
+
+ <img src="assets/iloverena.png" alt="a" />
+
 <img src="assets/rika.png" alt="a" />
 
 <img src="assets/renaa.gif" alt="a" /> 
+
+<img src="assets/beato.png" alt="a" /> 
 
 <img src="assets/higurashigirlslasttour.png" alt="a" /> 
 
@@ -467,7 +475,13 @@
 
 <img src="assets/acht.png" alt="a" />
 
+ <img src="assets/magolor.png" alt="a" />
+
+ <img src="assets/guzma.webp" alt="a" />
+
 <img src="assets/Postal.png" alt="a" /> 
+
+<img src="assets/postalstuff.png" alt="a" />
 
 <img src="assets/Osu.png" alt="a" />
 
@@ -529,6 +543,8 @@
 
 <img src="assets/purple.png" alt="a" />
 
+<img src="assets/rainrain.webp" alt="a" />
+
 <img src="assets/speedpaint.gif" alt="a" />
 
 <img src="assets/louiswain.png" alt="a" />
@@ -543,18 +559,21 @@
 
 <img src="assets/how.png" alt="a" />
 
+<img src="assets/onionring.png" alt="a" />
+
 <img src="assets/BTD.webp" alt="a" />
 
+ <img src="assets/breakingbad.webp" alt="a" />
+
 <img src="assets/markiplier.webp" alt="a" />
+
+ <img src="assets/divorce.png" alt="a" />
 
 <img src="assets/flight.webp" alt="a" />
 
 <img src="assets/sad.webp" alt="a" />
 
-<br>
-
-
-
+<img src="assets/sweezyjibbs.webp" alt="a" />
 
 <br>
 <img src="assets/stardivider.webp" alt="a" />
