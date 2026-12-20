@@ -77,10 +77,7 @@
  <details>
   <summary>𝗣𝗼𝗻𝘆𝘁𝗼𝘄𝗻</summary>
  <br>
- -C+H is fine
- <br>
- <br>
-  -I use dude, bruh, and bro in a neutral way
+ -C+H is fine 
   <br>
   <br>
  -Inspo is fine just don't 1/1 copy
@@ -90,9 +87,6 @@
  <br>
  <br>
  -Whisper me random things! I might not see it right away but I will see it eventually
- <br>
- <br>
- -Spam is okay when it comes to whispers
  <br>
  <br>
  -I'm usually at docks, spawn, or near bakery on safe server #1. I rotate between spots pretty often :D
@@ -110,9 +104,6 @@
 
 <details>
   <summary>𝗗𝗡𝗜</summary>
- <br>
--People who will use me as a therapist
-  <br>
   <br>
 -People seeking relationships (I am in a happy and loving relationship with my boyfriend :D)
   <br>
@@ -142,8 +133,8 @@
 <details>
   <summary>𝗕𝗼𝘂𝗻𝗱𝗮𝗿𝗶𝗲𝘀</summary>
  <br>
-  -Please do not say you love me, even platonically. There's other ways to convey fondness.
-  <br>
+  -Please don't say you love me. it's weird and makes me uncomfortable.
+ <br>
   <br>
   -Do not talk to me about cancer at all please
   <br>
