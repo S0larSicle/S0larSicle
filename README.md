@@ -1,6 +1,7 @@
-<sup>best viewed on pc! / star my repository! </sup>
+<sup>best viewed on pc! / star my repository! </sup> 
 <br>
 <div align="center">
+ THANK Y'ALL FOR ALL THE CHRISTMAS MESSAGES ON MY TREE!!!!! I LOVED READING EVERY SINGLE ONE OF THEM!!!
 ═════════════════════════════════════════════════════════════════════════════════════
 <img src="assets/factyfacty.gif" alt="a" /> <img src="assets/mikumiku.gif" alt="a" /> <img src="assets/cirnoo.gif" alt="a" /> <img src="assets/greenfacty.gif" alt="a" /> 
 ═════════════════════════════════════════════════════════════════════════════════════
