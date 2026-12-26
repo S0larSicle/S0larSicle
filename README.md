@@ -78,6 +78,7 @@
  <details>
   <summary>𝗣𝗼𝗻𝘆𝘁𝗼𝘄𝗻</summary>
  <br>
+  -People sometimes hide me for existing and I don't really know why? But if I'm sitting on someone or hiding someone, it's never intentional.
  -C+H is fine 
   <br>
   <br>
