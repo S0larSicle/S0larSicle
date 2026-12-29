@@ -80,7 +80,7 @@
  <details>
   <summary>𝗣𝗼𝗻𝘆𝘁𝗼𝘄𝗻</summary>
  <br>
-  -People sometimes hide me and I don't really know why? But if I'm sitting on someone or hiding someone, it's never intentional.
+  -Sometimes people randomly hide me so if I'm sitting on someone then it's completely unintentional <|3
  <br>
   <br>
     -C+H is fine 
