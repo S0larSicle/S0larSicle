@@ -1,9 +1,6 @@
 <sup>best viewed on pc! / star my repository! </sup> 
 <br>
 <div align="center">
- THANK Y'ALL FOR THE CHRISTMAS MESSAGES ON MY TREE!!!!! I LOVED READING EVERY SINGLE ONE OF THEM!!!
-  <br>
- ⋆｡‧˚ʚ𓊆<a href="https://colormytree.me/2026/01M8KFWWS2RPBD1HHH6BQS24WM">Message Archive</a>𓊇ɞ˚‧｡⋆
 ═════════════════════════════════════════════════════════════════════════════════════
 <img src="assets/factyfacty.gif" alt="a" /> <img src="assets/mikumiku.gif" alt="a" /> <img src="assets/cirnoo.gif" alt="a" /> <img src="assets/greenfacty.gif" alt="a" /> 
 ═════════════════════════════════════════════════════════════════════════════════════
