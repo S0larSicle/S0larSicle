@@ -68,7 +68,11 @@
   <br>
 ┆  <img src="assets/nomination.png" alt="a" /> ┆
   <br>
-  <sup>Thank you @pt-of-christmas + @pony-town-nominations + @pt-ship-nominations + @pt-everypony ! </sup>
+  ┆  <img src="assets/jermafannom.png" alt="a" /> ┆
+  <br>
+  ┆  <img src="assets/ichiheavykin.png" alt="a" /> ┆
+  <br>
+  <sup>Thank you @pt-of-christmas + @pony-town-nominations + @pt-ship-nominations + @pt-everypony + @pt-of-jollyness ! </sup>
   <br>
 ︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶
 <br>
