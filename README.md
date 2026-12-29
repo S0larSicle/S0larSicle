@@ -68,6 +68,7 @@
   ┆  <img src="assets/jermafannom.png" alt="a" /> ┆
   <br>
   ┆  <img src="assets/ichimatsukin.png" alt="a" /> ┆
+  ____________________________________________________________________________________________
   <br>
   <sup>Thank you @pt-of-christmas + @pony-town-nominations + @pt-ship-nominations + @pt-everypony + @pt-of-jollyness ! </sup>
   <br>
