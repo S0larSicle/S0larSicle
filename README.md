@@ -57,17 +57,17 @@
 <br>
 ︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶
 <br>
-┆ <img src="assets/christmas.png" alt="a" /> ┆
+ <img src="assets/christmas.png" alt="a" /> 
 <br>
-┆ <img src="assets/nomination2.png" alt="a" /> ┆
+ <img src="assets/nomination2.png" alt="a" /> 
   <br>
-  ┆ <img src="assets/nomination3.png" alt="a" /> ┆
+   <img src="assets/nomination3.png" alt="a" /> 
   <br>
-┆  <img src="assets/nomination.png" alt="a" /> ┆
+   <img src="assets/nomination.png" alt="a" /> 
   <br>
-  ┆  <img src="assets/jermafannom.png" alt="a" /> ┆
+    <img src="assets/jermafannom.png" alt="a" /> 
   <br>
-  ┆  <img src="assets/ichimatsukin.png" alt="a" /> ┆
+    <img src="assets/ichimatsukin.png" alt="a" /> 
   ____________________________________________________________________________________________
   <br>
   <sup>Thank you @pt-of-christmas + @pony-town-nominations + @pt-ship-nominations + @pt-everypony + @pt-of-jollyness ! </sup>
